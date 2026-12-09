@@ -57,11 +57,10 @@
 
 <h2>Security moves to the first line of code</h2>
 
-<p>The fair worry about skipping the prototype stage is security. Who checks the work, if nobody else takes it over?</p>
+<p>The other objection AI haters raise is security, and it is mostly inertia. Something built in two days feels too fresh to be safe. So they assume it was never reviewed, never hardened, never checked, simply because it was fast.</p>
 
-<p>In the past, the answer was human review, and it came late. A developer wrote the code, a colleague skimmed the pull request, and the security team looked at the whole thing weeks later, right before release. Reviews were sampled and rushed. They depended on what the reviewer happened to know that day. Configuration files, firewall rules and cloud permissions were rarely reviewed at all, because the people writing code didn't own them and the people owning them didn't read code. Problems found at the end were expensive to fix, so many were accepted as "known risks" and shipped anyway.</p>
+<p>That assumption comes from the old world, where speed meant cutting corners and review was a separate step that happened later. With AI, it is not a separate step. AI applies those checks at every moment it produces code, not once at the end. It flags the classic mistakes as it writes:</p>
 
-<p>AI changes the timing and the coverage. It looks at every change as it is being written, not weeks later. It doesn't get tired at the end of the day and it doesn't skip the boring files. It flags the classic mistakes immediately:</p>
 <ul>
   <li>SQL built by gluing strings together instead of parameters</li>
   <li>passwords and API keys pasted into code or config</li>
