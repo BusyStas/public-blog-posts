@@ -1,5 +1,9 @@
 {
   "posts": {
+    "weekend-prototype-goes-live": {
+      "title": "Von der Idee in die Produktion, in einem Zug",
+      "summary": "KI hat mehr getan, als Prototypen zu beschleunigen. Sie führt Entwickler durch Cloud-Konfiguration, YAML, Zertifikate und Netzwerk, sodass es keine eigene Prototyp-Phase mehr gibt: Sie bauen, liefern aus und betreiben selbst."
+    },
     "ai-wont-kill-left-navigation-bar": {
       "title": "Warum KI die linke Navigationsleiste nicht abschaffen wird",
       "summary": "Reine Chat-Oberflächen klingen modern, doch ein Menü ist die Sitemap, die Nutzer brauchen. Warum KI innerhalb der Navigation arbeiten sollte, mit Lehren aus Sprachbefehlen, Notion und Claude."

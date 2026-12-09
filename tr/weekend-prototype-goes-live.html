@@ -1,0 +1,83 @@
+<h2>Sürekli duyduğum şikâyet</h2>
+
+<p>Mühendislik çevrelerinde genellikle bir iç çekişle anlatılan bir hikâye dolaşıyor. Biri yapay zekâyla bir hafta sonunda çalışan bir prototip yapıyor. Pazartesi CTO'nun odasına girip bunu canlıya almak istiyor. Sonra da onu üretime hazırlamak, sağlamlaştırmak ve önümüzdeki birkaç yıl boyunca desteklemek başka birinin başına kalıyor.</p>
+
+<p>Yapay zekâ karşıtları bu hikâyeyi yapay zekâ hakkında bir uyarı olarak anlatıyor. Bence hikâye yapay zekâyı üç açıdan yanlış anlıyor.</p>
+
+<h2>Birincisi: "başka biri" yok</h2>
+
+<p>Hikâye, yapay zekânın sessizce ortadan kaldırdığı bir iş bölümünü varsayıyor. Geçmişte bu iş bölümü mantıklıydı. Geliştiriciler kodu yazardı ve altyapıyla da uğraşmaları, yani sunucular, ağlar, dağıtımlar ve sertifikalarla, pratikte mümkün değildi. Bu iş başka insanlara, çoğu zaman birkaç ayrı ekibe aitti.</p>
+
+<p>Yapay zekâ bunu değiştiriyor. Kodlayıcılara yardım edip onları tüm altyapı kurulumunda adım adım yönlendirebiliyor; böylece canlıya çıkmak artık kodlayıcıların kendi başına yapabileceği bir iş. Yapay zekâdan en çok verim alanlar prototipleri duvarın öbür tarafına fırlatmıyor. Yazılımı kendileri yapıyor, yayına alıyor ve işletiyor.</p>
+
+<p>Asıl değişim de ürettikleri şeyde. Geliştiriciler artık daha önce yapamayacakları yazılımları üretebiliyor. Tembellikten değil, çok pratik nedenlerden ötürü:</p>
+<ul>
+  <li><strong>Beceriler.</strong> Mobil tarafa hiç dokunmamış bir backend geliştiricisi artık mobil uygulama yayınlayabiliyor. C# bilen biri Godot oyunu ya da Solana programı yazabiliyor.</li>
+  <li><strong>Varlıklar.</strong> Tasarım, metinler, ikonlar, bir düzine dile çeviriler: eskiden bir tasarımcı, bir yazar ve bir çeviri bütçesi gerektiren şeyler.</li>
+  <li><strong>Teknoloji.</strong> Öğrenmesi saatler değil aylar sürdüğü için ulaşılamayan diller, framework'ler ve platformlar.</li>
+  <li><strong>Özellikler.</strong> Google veya Apple ile giriş, çevrimiçi ödemeler, gelişmiş çevrimiçi editörler, arama, e-posta bildirimleri: eskiden her biri başlı başına bir proje olan özellikler, artık bir öğleden sonrada siteye ekleniyor.</li>
+</ul>
+
+<p>Yani soru "bunu kim destekleyecek?" değil. Onu yapan kişi, çoğu zaman desteklemek için de en uygun kişi, çünkü yapay zekâ ona bu konuda da yardım ediyor.</p>
+
+<h2>İkincisi: yapay zekâ sadece kod yazmak değil</h2>
+
+<p>Şikâyet, yapay zekânın katkısının kod derlendiğinde bittiğini sessizce varsayıyor. Bu da açıkçası beni en çok şaşırtan kısmı gözden kaçırıyor.</p>
+
+<p>Kod yazmak, bir geliştiriciyle canlı bir ürün arasındaki tek duvar hiçbir zaman olmadı. Daha büyük duvar, kodun etrafındaki her şeydi:</p>
+<ul>
+  <li>bulut servislerini ve izinlerini yapılandırmak</li>
+  <li>derleme hatları ve dağıtımlar için YAML yazmak</li>
+  <li>DNS, alan adları, TLS sertifikaları</li>
+  <li>bağlantı dizeleri, gizli anahtarlar, güvenlik duvarları, ağ kuralları</li>
+  <li>konteynerler, zamanlanmış işler, depolama bucket'ları, izleme</li>
+</ul>
+
+<p>Çoğu geliştirici bu konularda çok az şey bilir ve bu hiçbir zaman kişisel bir kusur değildi. Tipik bir şirkette bunların hepsi başka ekiplere aitti: altyapı, ağ, güvenlik, DevOps, DBA'lar. Geliştiricinin işi kodu yazıp ardından talep açmaktı.</p>
+
+<p>Yapay zekâ bunu değiştirdi. Geliştiriciyi Dockerfile'da, dağıtım komutunda, DNS kaydında, sertifikada, güvenlik duvarı kuralında adım adım yönlendiriyor. Her adımın neden gerekli olduğunu açıklıyor. Bir şey başarısız olduğunda hatayı okuyup çözüm öneriyor. Geliştirici artık kendi dağıtımında bir yolcu değil.</p>
+
+<h2>Prototip her zaman mümkündü. Canlıya çıkmak değildi.</h2>
+
+<p>Hafta sonu hikâyesinin atladığı ayrım bu.</p>
+
+<p>Geliştiriciler her zaman çalışan bir prototip yapabiliyordu. Yetenekli insanlar hafta sonu var olduğundan beri hafta sonlarında bir şeyler kurcalıyor. Kendi başlarına yapamadıkları şey canlıya çıkmaktı. Canlıya çıkmak için başka insanlardan oluşan bir zincir gerekiyordu: sunucu açacak biri, port açacak biri, sertifika verecek biri, dağıtımı onaylayacak biri. Her halka bir talep, bir toplantı, bir bekleyişti.</p>
+
+<p>Bu yüzden pek çok iyi prototip bir dizüstü bilgisayarda öldü. Kod kötü olduğu için değil, üretime giden yol başkalarının kuyruklarından geçtiği için.</p>
+
+<p>Yapay zekâ bu yolun büyük kısmını ortadan kaldırdı. Bir geliştirici artık yaptığı şeyi, kendi yapılandırdığı ve anladığı altyapıda, kimseden onu çalışır hâle getirmesini istemeden kendisi üretimde çalıştırabiliyor.</p>
+
+<h2>Üçüncüsü: kod en baştan daha iyi</h2>
+
+<p>Yapay zekâ karşıtları, yapay zekânın çıktısını daha sonra birinin yeniden yazması gerekecek aceleye getirilmiş bir çözüm olarak hayal ediyor. Yapay zekânın gerçekte getirdiğini görmezden geliyor ya da basitçe unutuyorlar: daha ilk sürümden çok daha iyi kod.</p>
+
+<p>Yapay zekâ bir şey yazmadan önce çözümün şeklini düşünüyor. İşe uygun kalıpları seçiyor: düzgün katmanlama, parametreli veri erişimi, mantıklı hata yönetimi, kodun dışında tutulan yapılandırma. Daha hiçbir şey inşa edilmeden güvenlik ve gizliliği düşünüyor: hangi veriler toplanıyor, kim görebiliyor, gizli anahtarlar nerede duruyor, neyin şifrelenmesi gerekiyor, neyin hiç saklanmaması gerekiyor. Eski dünyada bu sorular çoğu zaman ancak ilk sürüm çalışmaya başladıktan sonra, cevabı değiştirmek pahalıyken gündeme gelirdi.</p>
+
+<p>Eski prototip aşamasının neden mantıklı olduğu ve artık neden olmadığı da bu. Prototip, ilk sürümün kaba olması beklendiği için atılacak bir taslaktı. İlk sürüm doğru kalıplar ve doğru güvenlik önlemleriyle başladığında atılacak bir şey kalmıyor.</p>
+
+<h2>Güvenlik kodun ilk satırına taşınıyor</h2>
+
+<p>Yapay zekâ karşıtlarının diğer itirazı güvenlik ve bu çoğunlukla ataletten kaynaklanıyor. İki günde yapılmış bir şey güvenli olamayacak kadar yeni görünüyor. Bu yüzden sırf hızlı yapıldığı için hiç incelenmediğini, hiç sağlamlaştırılmadığını, hiç kontrol edilmediğini varsayıyorlar.</p>
+
+<p>Bu varsayım, hızın köşe kesmek anlamına geldiği ve incelemenin sonradan gelen ayrı bir adım olduğu eski dünyadan geliyor. Yapay zekâyla bu ayrı bir adım değil. Yapay zekâ bu kontrolleri sonunda bir kez değil, kod ürettiği her an uyguluyor. Klasik hataları yazarken işaretliyor:</p>
+
+<ul>
+  <li>parametre yerine dizeler birleştirilerek kurulan SQL</li>
+  <li>koda veya yapılandırmaya yapıştırılmış parolalar ve API anahtarları</li>
+  <li>kimin çağırdığını kontrol etmeyi unutan endpoint'ler</li>
+  <li>tüm internete açık depolama bucket'ları, veritabanları veya portlar</li>
+  <li>servisin ihtiyacından çok daha geniş bulut izinleri</li>
+  <li>bilinen güvenlik açıkları olan kütüphaneler</li>
+</ul>
+
+<p>Ve aynı yapay zekâ YAML, DNS ve güvenlik duvarında yardım ettiği için onları da inceliyor. Eskiden ekipler arasında kalan altyapı artık kodla aynı ilgiyi görüyor.</p>
+
+<p>Yani güvenlik artık projenin sonundaki bir kapı değil. İlk satırdan itibaren içine yerleşik ve fikirden üretime tek seferde gitmeyi makul kılan da tam olarak bu.</p>
+
+<h2>Asıl risk başka</h2>
+
+<p>Bunların hiçbiri üretimin kolay olduğu ya da disiplinin önemsiz olduğu anlamına gelmiyor. Güvenlik, maliyet kontrolü, yedekler ve izleme hâlâ gerçek bir düşünce gerektiriyor ve bunları yapılandırmanıza yardım eden bir yapay zekâ, doğru soruları sormazsanız onları kötü yapılandırmanıza da yardım edebilir.</p>
+
+<p>Ama bu, işi başkasına devretmek için değil, bütünüyle sahiplenmek için bir neden. Geleceğin en sağlıklı hâli "yapay zekâ yapar, başkası çeker" değil. Onu yapan, yayına alan ve çalışır tutan geliştirici; yapay zekâ da eskiden beş ayrı ekibe ait olan kısımları üstleniyor.</p>
+
+<p class="answer"><strong>Yapay zekâyla artık prototip aşaması yok. Geliştiriciler fikirden üretime tek seferde gidiyor ve onu kendi başlarına çalışır tutuyor.</strong></p>

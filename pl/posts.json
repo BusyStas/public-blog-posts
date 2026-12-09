@@ -1,5 +1,9 @@
 {
   "posts": {
+    "weekend-prototype-goes-live": {
+      "title": "Od pomysłu do produkcji za jednym podejściem",
+      "summary": "AI zrobiła więcej, niż tylko przyspieszyła prototypy. Prowadzi programistów przez konfigurację chmury, YAML, certyfikaty i sieci, więc nie ma już osobnego etapu prototypu: sami budują, wdrażają i utrzymują."
+    },
     "ai-wont-kill-left-navigation-bar": {
       "title": "Dlaczego AI nie zabije lewego paska nawigacji",
       "summary": "Interfejsy wyłącznie czatowe brzmią nowocześnie, ale menu to mapa serwisu, której potrzebują użytkownicy. Dlaczego AI powinna działać wewnątrz nawigacji, z lekcjami z poleceń głosowych, Notiona i Claude'a."

@@ -1,5 +1,9 @@
 {
   "posts": {
+    "weekend-prototype-goes-live": {
+      "title": "Od ideje do produkcije u jednom potezu",
+      "summary": "Umjetna inteligencija nije samo ubrzala prototipove. Vodi programere kroz konfiguraciju oblaka, YAML, certifikate i mreže, pa više nema zasebne faze prototipa: sami grade, objavljuju i vode sustav."
+    },
     "ai-wont-kill-left-navigation-bar": {
       "title": "Zašto AI neće ubiti lijevu navigacijsku traku",
       "summary": "Sučelja samo s chatom zvuče moderno, ali izbornik je mapa weba koja je korisnicima potrebna. Zašto AI treba raditi unutar navigacije, uz lekcije iz glasovnih naredbi, Notiona i Claudea."

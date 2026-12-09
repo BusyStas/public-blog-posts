@@ -1,5 +1,9 @@
 {
   "posts": {
+    "weekend-prototype-goes-live": {
+      "title": "从想法到生产，一步到位",
+      "summary": "AI 不只是加快了原型制作。它带着开发者完成云配置、YAML、证书和网络设置，因此不再有单独的原型阶段：开发者自己构建、发布并运维。"
+    },
     "ai-wont-kill-left-navigation-bar": {
       "title": "为什么 AI 不会杀死左侧导航栏",
       "summary": "纯聊天界面听起来很现代,但菜单是用户需要的站点地图。为什么 AI 应该在导航之内工作,以及来自语音命令、Notion 和 Claude 的经验。"

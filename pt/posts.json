@@ -1,5 +1,9 @@
 {
   "posts": {
+    "weekend-prototype-goes-live": {
+      "title": "Da ideia à produção, de uma vez só",
+      "summary": "A IA fez mais do que acelerar protótipos. Ela conduz os desenvolvedores pela configuração de nuvem, YAML, certificados e redes, então não há mais uma fase de protótipo separada: eles constroem, publicam e operam por conta própria."
+    },
     "ai-wont-kill-left-navigation-bar": {
       "title": "Por que a IA não vai matar a barra de navegação à esquerda",
       "summary": "Interfaces só de chat parecem modernas, mas o menu é o mapa do site de que os usuários precisam. Por que a IA deve trabalhar dentro da navegação, com lições dos comandos de voz, do Notion e do Claude."

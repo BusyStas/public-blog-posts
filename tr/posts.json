@@ -1,5 +1,9 @@
 {
   "posts": {
+    "weekend-prototype-goes-live": {
+      "title": "Fikirden üretime, tek seferde",
+      "summary": "Yapay zekâ prototipleri hızlandırmaktan fazlasını yaptı. Geliştiricileri bulut yapılandırması, YAML, sertifikalar ve ağ ayarlarında yönlendiriyor; artık ayrı bir prototip aşaması yok: kendileri yapıyor, yayına alıyor ve işletiyorlar."
+    },
     "ai-wont-kill-left-navigation-bar": {
       "title": "Yapay Zeka Sol Gezinme Çubuğunu Neden Öldürmeyecek",
       "summary": "Yalnızca sohbetten oluşan arayüzler modern görünür, ancak menü kullanıcıların ihtiyaç duyduğu site haritasıdır. Yapay zekanın neden gezinmenin içinde çalışması gerektiği; sesli komutlar, Notion ve Claude'dan dersler."

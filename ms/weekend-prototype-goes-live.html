@@ -1,0 +1,83 @@
+<h2>Rungutan yang sering saya dengar</h2>
+
+<p>Ada satu cerita yang beredar dalam kalangan jurutera, biasanya diceritakan sambil mengeluh. Seseorang menggunakan AI untuk membina prototaip yang berfungsi pada hujung minggu. Pada hari Isnin, dia masuk ke pejabat CTO dan meminta supaya ia dilancarkan ke produksi. Kemudian orang lain pula terpaksa menyediakannya untuk produksi, mengukuhkannya dan menyokongnya untuk beberapa tahun akan datang.</p>
+
+<p>Pembenci AI menceritakan kisah ini sebagai amaran tentang AI. Saya rasa cerita ini salah faham tentang AI, dalam tiga cara.</p>
+
+<h2>Pertama: tiada "orang lain"</h2>
+
+<p>Cerita ini menganggap wujudnya satu pembahagian kerja yang sedang dipadamkan oleh AI secara senyap. Dahulu, pembahagian itu masuk akal. Pembangun menulis kod, dan memang tidak praktikal untuk mereka turut menguruskan infrastruktur: pelayan, rangkaian, pelaksanaan, sijil. Kerja itu milik orang lain, sering kali beberapa pasukan berasingan.</p>
+
+<p>AI mengubah perkara ini. Ia boleh membantu pengekod dan membimbing mereka melalui keseluruhan persediaan infrastruktur, jadi melancarkan sistem kini boleh dilakukan sendiri oleh pengekod. Mereka yang paling banyak mendapat manfaat daripada AI tidak membaling prototaip ke seberang tembok. Mereka membina perisian itu, melancarkannya dan mengendalikannya sendiri.</p>
+
+<p>Dan apa yang mereka bina itulah perubahan sebenar. Pembangun kini boleh menghasilkan perisian yang dahulu memang tidak mampu mereka bina. Bukan kerana malas, tetapi atas sebab yang sangat praktikal:</p>
+<ul>
+  <li><strong>Kemahiran.</strong> Pembangun backend yang tidak pernah menyentuh mudah alih kini boleh melancarkan aplikasi mudah alih. Seseorang yang mahir C# boleh menulis permainan Godot atau program Solana.</li>
+  <li><strong>Aset.</strong> Reka bentuk, teks, ikon, terjemahan ke dalam sedozen bahasa: perkara yang dahulu memerlukan pereka, penulis dan bajet terjemahan.</li>
+  <li><strong>Teknologi.</strong> Bahasa, framework dan platform yang dahulu di luar jangkauan kerana mempelajarinya mengambil masa berbulan-bulan, bukan berjam-jam.</li>
+  <li><strong>Ciri.</strong> Log masuk dengan Google atau Apple, pembayaran dalam talian, editor dalam talian yang lengkap, carian, pemberitahuan e-mel: ciri yang dahulu masing-masing merupakan projek tersendiri, kini ditambah ke laman web dalam satu petang.</li>
+</ul>
+
+<p>Jadi soalannya bukan "siapa yang akan menyokong ini?". Orang yang membinanya selalunya paling sesuai untuk menyokongnya, kerana AI membantunya dalam hal itu juga.</p>
+
+<h2>Kedua: AI bukan sekadar menulis kod</h2>
+
+<p>Rungutan itu secara senyap menganggap sumbangan AI berakhir apabila kod berjaya dikompil. Ini terlepas pandang bahagian yang, terus terang, paling mengejutkan saya.</p>
+
+<p>Menulis kod tidak pernah menjadi satu-satunya tembok antara pembangun dan produk yang beroperasi. Tembok yang lebih besar ialah segala-galanya di sekeliling kod:</p>
+<ul>
+  <li>mengkonfigurasi perkhidmatan awan dan kebenarannya</li>
+  <li>menulis YAML untuk pipeline binaan dan pelaksanaan</li>
+  <li>DNS, domain, sijil TLS</li>
+  <li>rentetan sambungan, rahsia, firewall, peraturan rangkaian</li>
+  <li>kontena, tugas berjadual, bucket storan, pemantauan</li>
+</ul>
+
+<p>Kebanyakan pembangun tahu sangat sedikit tentang perkara ini, dan itu tidak pernah menjadi kelemahan peribadi. Dalam syarikat biasa, semua itu milik pasukan lain: infrastruktur, rangkaian, keselamatan, DevOps, DBA. Tugas pembangun ialah menulis kod dan kemudian membuka tiket.</p>
+
+<p>AI mengubahnya. Ia membimbing pembangun melalui Dockerfile, arahan pelaksanaan, rekod DNS, sijil, peraturan firewall. Ia menerangkan mengapa setiap langkah diperlukan. Apabila sesuatu gagal, ia membaca ralat dan mencadangkan pembetulan. Pembangun bukan lagi penumpang dalam pelaksanaan mereka sendiri.</p>
+
+<h2>Prototaip sentiasa mungkin. Melancarkan sistem tidak.</h2>
+
+<p>Inilah perbezaan yang dilangkau oleh cerita hujung minggu itu.</p>
+
+<p>Pembangun sentiasa boleh membina prototaip yang berfungsi. Orang berbakat sudah mencipta sesuatu pada hujung minggu sejak wujudnya hujung minggu. Apa yang tidak dapat mereka lakukan sendiri ialah melancarkannya. Melancarkan sistem memerlukan rantaian orang lain: seseorang untuk menyediakan pelayan, seseorang untuk membuka port, seseorang untuk mengeluarkan sijil, seseorang untuk meluluskan pelaksanaan. Setiap mata rantai ialah tiket, mesyuarat, penantian.</p>
+
+<p>Sebab itulah begitu banyak prototaip yang bagus mati di dalam komputer riba. Bukan kerana kodnya buruk, tetapi kerana jalan ke produksi melalui barisan menunggu orang lain.</p>
+
+<p>AI telah membuang sebahagian besar jalan itu. Pembangun kini boleh mengambil apa yang mereka bina dan menjalankannya sendiri dalam produksi, pada infrastruktur yang mereka konfigurasikan dan fahami, tanpa meminta sesiapa menjadikannya boleh dijalankan untuk mereka.</p>
+
+<h2>Ketiga: kod lebih baik dari awal lagi</h2>
+
+<p>Pembenci AI membayangkan hasil AI sebagai penyelesaian tergesa-gesa yang kelak perlu ditulis semula oleh orang lain. Mereka mengabaikan, atau sekadar terlupa, apa yang sebenarnya dibawa oleh AI: kod yang jauh lebih baik sejak versi pertama.</p>
+
+<p>Sebelum menulis apa-apa, AI sudah memikirkan bentuk penyelesaian. Ia memilih corak yang sesuai untuk tugas itu: lapisan yang teratur, akses data berparameter, pengendalian ralat yang wajar, konfigurasi yang diasingkan daripada kod. Ia memikirkan keselamatan dan privasi sebelum apa-apa dibina: data apa yang dikumpul, siapa yang boleh melihatnya, di mana rahsia disimpan, apa yang perlu disulitkan, apa yang langsung tidak patut disimpan. Dalam dunia lama, soalan-soalan ini sering timbul hanya selepas versi pertama sudah berjalan, ketika mengubah jawapannya mahal.</p>
+
+<p>Sebab itulah peringkat prototaip lama dahulu masuk akal dan kini tidak lagi. Prototaip ialah draf untuk dibuang kerana versi pertama dijangka kasar. Apabila versi pertama bermula dengan corak yang betul dan perlindungan yang betul, tiada apa yang perlu dibuang.</p>
+
+<h2>Keselamatan berpindah ke baris pertama kod</h2>
+
+<p>Bantahan lain daripada pembenci AI ialah keselamatan, dan kebanyakannya hanyalah inersia. Sesuatu yang dibina dalam dua hari terasa terlalu baharu untuk selamat. Jadi mereka menganggap ia tidak pernah disemak, tidak pernah diperkukuh, tidak pernah diperiksa, semata-mata kerana ia dibuat dengan pantas.</p>
+
+<p>Andaian itu datang daripada dunia lama, di mana kepantasan bermakna mengambil jalan pintas dan semakan ialah langkah berasingan yang berlaku kemudian. Dengan AI, ia bukan langkah berasingan. AI menggunakan semakan itu pada setiap saat ia menghasilkan kod, bukan sekali sahaja di penghujung. Ia menandakan kesilapan klasik semasa menulis:</p>
+
+<ul>
+  <li>SQL yang dibina dengan mencantumkan rentetan dan bukannya parameter</li>
+  <li>kata laluan dan kunci API yang ditampal ke dalam kod atau konfigurasi</li>
+  <li>endpoint yang terlupa memeriksa siapa yang memanggil</li>
+  <li>bucket storan, pangkalan data atau port yang terbuka kepada seluruh internet</li>
+  <li>kebenaran awan yang jauh lebih luas daripada keperluan perkhidmatan</li>
+  <li>pustaka dengan kelemahan yang diketahui</li>
+</ul>
+
+<p>Dan kerana AI yang sama membantu dengan YAML, DNS dan firewall, ia menyemak semua itu juga. Infrastruktur yang dahulu tercicir antara pasukan kini mendapat perhatian yang sama seperti kod.</p>
+
+<p>Jadi keselamatan bukan lagi pintu pagar di penghujung projek. Ia terbina sejak baris pertama, dan itulah yang menjadikan wajar untuk pergi dari idea ke produksi dalam satu langkah.</p>
+
+<h2>Risiko sebenar adalah lain</h2>
+
+<p>Semua ini tidak bermakna produksi itu mudah atau disiplin tidak penting. Keselamatan, kawalan kos, sandaran dan pemantauan masih memerlukan pemikiran sebenar, dan AI yang membantu anda mengkonfigurasinya juga boleh membantu anda mengkonfigurasinya dengan buruk jika anda tidak bertanya soalan yang betul.</p>
+
+<p>Tetapi itu sebab untuk memiliki keseluruhannya, bukan untuk menyerahkannya kepada orang lain. Versi masa depan yang paling sihat bukanlah "AI membinanya, orang lain menanggung susahnya". Ia ialah pembangun yang membina, melancarkan dan memastikan sistem terus berjalan, dengan AI meliputi bahagian yang dahulu milik lima pasukan lain.</p>
+
+<p class="answer"><strong>Dengan AI, tiada lagi peringkat prototaip. Pembangun pergi dari idea ke produksi dalam satu langkah, dan memastikannya terus berjalan, sendiri.</strong></p>

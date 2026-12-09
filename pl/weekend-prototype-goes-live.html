@@ -1,0 +1,83 @@
+<h2>Skarga, którą wciąż słyszę</h2>
+
+<p>W środowisku inżynierów krąży pewna historia, zwykle opowiadana z westchnieniem. Ktoś z pomocą AI buduje w weekend działający prototyp. W poniedziałek wchodzi do gabinetu CTO i prosi o wdrożenie go na produkcję. A potem ktoś inny musi go doprowadzić do stanu produkcyjnego, wzmocnić i utrzymywać przez kolejne lata.</p>
+
+<p>Przeciwnicy AI opowiadają tę historię jako ostrzeżenie przed AI. Uważam, że ta historia źle rozumie AI, i to na trzy sposoby.</p>
+
+<h2>Po pierwsze: nie ma „kogoś innego”</h2>
+
+<p>Historia zakłada podział, który AI po cichu zaciera. Dawniej ten podział miał sens. Programiści pisali kod i zajmowanie się jeszcze infrastrukturą — serwerami, sieciami, wdrożeniami, certyfikatami — było dla nich po prostu niepraktyczne. Ta praca należała do innych ludzi, często do kilku osobnych zespołów.</p>
+
+<p>AI to zmienia. Może wspierać programistów i przeprowadzić ich przez całą konfigurację infrastruktury, więc wejście na produkcję programiści mogą teraz zrobić sami. Ci, którzy najwięcej wyciągają z AI, nie przerzucają prototypów przez płot. Sami budują oprogramowanie, sami je wdrażają i sami je utrzymują.</p>
+
+<p>A to, co budują, jest prawdziwą zmianą. Programiści mogą teraz tworzyć oprogramowanie, którego wcześniej po prostu nie byliby w stanie zbudować. Nie z lenistwa, lecz z bardzo praktycznych powodów:</p>
+<ul>
+  <li><strong>Umiejętności.</strong> Programista backendu, który nigdy nie dotykał aplikacji mobilnych, może teraz wydać aplikację mobilną. Osoba od C# może napisać grę w Godot albo program na Solanie.</li>
+  <li><strong>Zasoby.</strong> Projekt graficzny, teksty, ikony, tłumaczenia na kilkanaście języków: rzeczy, które kiedyś wymagały grafika, copywritera i budżetu na tłumaczenia.</li>
+  <li><strong>Technologia.</strong> Języki, frameworki i platformy, które były poza zasięgiem, bo ich nauka zajmowała miesiące, a nie godziny.</li>
+  <li><strong>Funkcje.</strong> Logowanie przez Google lub Apple, płatności online, rozbudowane edytory online, wyszukiwanie, powiadomienia e-mail: funkcje, z których każda była kiedyś osobnym projektem, teraz trafiają na stronę w jedno popołudnie.</li>
+</ul>
+
+<p>Pytanie nie brzmi więc: „kto będzie to utrzymywał?”. Osoba, która to zbudowała, często najlepiej nadaje się do utrzymania, bo AI pomaga jej również w tym.</p>
+
+<h2>Po drugie: AI to nie tylko pisanie kodu</h2>
+
+<p>Skarga po cichu zakłada, że wkład AI kończy się, gdy kod się kompiluje. Pomija przy tym część, która szczerze mówiąc zaskoczyła mnie najbardziej.</p>
+
+<p>Pisanie kodu nigdy nie było jedynym murem między programistą a działającym produktem. Większym murem było wszystko wokół kodu:</p>
+<ul>
+  <li>konfiguracja usług chmurowych i ich uprawnień</li>
+  <li>pisanie YAML dla pipeline'ów budowania i wdrożeń</li>
+  <li>DNS, domeny, certyfikaty TLS</li>
+  <li>connection stringi, sekrety, firewalle, reguły sieciowe</li>
+  <li>kontenery, zadania harmonogramowane, buckety, monitoring</li>
+</ul>
+
+<p>Większość programistów wie o tym bardzo niewiele i nigdy nie była to osobista wada. W typowej firmie wszystko to należało do innych zespołów: infrastruktury, sieci, bezpieczeństwa, DevOps, DBA. Zadaniem programisty było napisać kod, a potem zakładać zgłoszenia.</p>
+
+<p>AI to zmieniło. Prowadzi programistę przez Dockerfile, polecenie wdrożenia, rekord DNS, certyfikat, regułę firewalla. Wyjaśnia, po co jest każdy krok. Gdy coś się nie uda, czyta błąd i proponuje poprawkę. Programista nie jest już pasażerem we własnym wdrożeniu.</p>
+
+<h2>Prototyp zawsze był możliwy. Wejście na produkcję — nie.</h2>
+
+<p>To jest rozróżnienie, które weekendowa historia pomija.</p>
+
+<p>Programiści zawsze potrafili zbudować działający prototyp. Utalentowani ludzie składają coś w weekendy, odkąd istnieją weekendy. Tym, czego nie mogli zrobić sami, było wejście na produkcję. Wymagało ono łańcucha innych ludzi: kogoś, kto przydzieli serwer, kogoś, kto otworzy port, kogoś, kto wystawi certyfikat, kogoś, kto zatwierdzi wdrożenie. Każde ogniwo to zgłoszenie, spotkanie, czekanie.</p>
+
+<p>Dlatego tak wiele dobrych prototypów umarło na laptopie. Nie dlatego, że kod był zły, ale dlatego, że droga na produkcję prowadziła przez cudze kolejki.</p>
+
+<p>AI usunęła większość tej drogi. Programista może teraz wziąć to, co zbudował, i sam uruchomić to na produkcji, na infrastrukturze, którą skonfigurował i rozumie, bez proszenia kogokolwiek, żeby mu to uruchomił.</p>
+
+<h2>Po trzecie: kod jest lepszy od samego początku</h2>
+
+<p>Przeciwnicy AI wyobrażają sobie jej wynik jako szybką prowizorkę, którą ktoś będzie musiał później przepisać. Ignorują albo po prostu zapominają, co AI naprawdę wnosi: znacznie lepszy kod od pierwszej wersji.</p>
+
+<p>Zanim cokolwiek napisze, AI już myśli o kształcie rozwiązania. Dobiera wzorce odpowiednie do zadania: porządny podział na warstwy, sparametryzowany dostęp do danych, rozsądną obsługę błędów, konfigurację trzymaną poza kodem. Myśli o bezpieczeństwie i prywatności, zanim cokolwiek powstanie: jakie dane są zbierane, kto może je widzieć, gdzie są przechowywane sekrety, co powinno być szyfrowane, czego w ogóle nie należy przechowywać. W dawnym świecie te pytania często pojawiały się dopiero, gdy pierwsza wersja już działała, a zmiana odpowiedzi była kosztowna.</p>
+
+<p>Dlatego dawny etap prototypu miał sens, a teraz go nie ma. Prototyp był szkicem do wyrzucenia, bo od pierwszej wersji oczekiwano, że będzie surowa. Gdy pierwsza wersja zaczyna się od właściwych wzorców i właściwych zabezpieczeń, nie ma czego wyrzucać.</p>
+
+<h2>Bezpieczeństwo przenosi się do pierwszej linii kodu</h2>
+
+<p>Drugi zarzut przeciwników AI to bezpieczeństwo, i to głównie bezwładność. Coś zbudowanego w dwa dni wydaje się zbyt świeże, by było bezpieczne. Zakładają więc, że nikt tego nie przeglądał, nie wzmacniał ani nie sprawdzał, tylko dlatego, że powstało szybko.</p>
+
+<p>To założenie pochodzi ze starego świata, w którym szybkość oznaczała chodzenie na skróty, a przegląd był osobnym krokiem, który przychodził później. Z AI to nie jest osobny krok. AI stosuje te kontrole w każdej chwili, gdy tworzy kod, a nie raz na końcu. Wychwytuje klasyczne błędy już podczas pisania:</p>
+
+<ul>
+  <li>SQL budowany przez sklejanie stringów zamiast parametrów</li>
+  <li>hasła i klucze API wklejone do kodu lub konfiguracji</li>
+  <li>endpointy, które zapomniały sprawdzić, kto je wywołuje</li>
+  <li>buckety, bazy danych lub porty otwarte na cały internet</li>
+  <li>uprawnienia w chmurze znacznie szersze, niż potrzebuje usługa</li>
+  <li>biblioteki ze znanymi podatnościami</li>
+</ul>
+
+<p>A ponieważ ta sama AI pomaga przy YAML, DNS i firewallu, sprawdza również je. Infrastruktura, która kiedyś wpadała między zespoły, dostaje teraz tyle samo uwagi co kod.</p>
+
+<p>Bezpieczeństwo nie jest więc już bramką na końcu projektu. Jest wbudowane od pierwszej linii i właśnie dlatego rozsądne jest przejście od pomysłu do produkcji za jednym podejściem.</p>
+
+<h2>Prawdziwe ryzyko jest gdzie indziej</h2>
+
+<p>Nic z tego nie oznacza, że produkcja jest łatwa ani że dyscyplina nie ma znaczenia. Bezpieczeństwo, kontrola kosztów, kopie zapasowe i monitoring nadal wymagają prawdziwego namysłu, a AI, która pomaga je skonfigurować, może też pomóc skonfigurować je źle, jeśli nie zada się właściwych pytań.</p>
+
+<p>Ale to powód, by wziąć odpowiedzialność za całość, a nie oddawać ją komuś innemu. Najzdrowsza wersja przyszłości to nie „AI buduje, a ktoś inny cierpi”. To programista, który buduje, wdraża i utrzymuje system, a AI pokrywa części, które kiedyś należały do pięciu innych zespołów.</p>
+
+<p class="answer"><strong>Z AI nie ma już etapu prototypu. Programiści przechodzą od pomysłu do produkcji za jednym podejściem i sami utrzymują to w działaniu.</strong></p>

@@ -1,0 +1,83 @@
+<h2>Pritužba koju stalno slušam</h2>
+
+<p>U inženjerskim krugovima kruži jedna priča, obično ispričana uz uzdah. Netko uz pomoć umjetne inteligencije preko vikenda napravi prototip koji radi. U ponedjeljak uđe u ured CTO-a i traži da se to pusti u produkciju. A onda netko drugi mora to pripremiti za produkciju, učvrstiti i održavati sljedećih nekoliko godina.</p>
+
+<p>Mrzitelji umjetne inteligencije pričaju ovu priču kao upozorenje o umjetnoj inteligenciji. Mislim da ta priča krivo razumije umjetnu inteligenciju, i to na tri načina.</p>
+
+<h2>Prvo: nema „nekog drugog“</h2>
+
+<p>Priča pretpostavlja podjelu koju umjetna inteligencija tiho briše. U prošlosti je ta podjela imala smisla. Programeri su pisali kod i jednostavno nije bilo praktično da se bave i infrastrukturom: poslužiteljima, mrežama, implementacijama, certifikatima. Taj posao pripadao je drugim ljudima, često nekoliko zasebnih timova.</p>
+
+<p>Umjetna inteligencija to mijenja. Može pomagati programerima i provesti ih kroz cijelo postavljanje infrastrukture, pa izlazak u produkciju programeri sada mogu odraditi sami. Oni koji iz nje izvlače najviše ne prebacuju prototipove preko zida. Sami grade softver, sami ga objavljuju i sami ga vode.</p>
+
+<p>A ono što grade prava je promjena. Programeri sada mogu izraditi softver koji prije jednostavno ne bi mogli napraviti. Ne zbog lijenosti, nego iz vrlo praktičnih razloga:</p>
+<ul>
+  <li><strong>Vještine.</strong> Backend programer koji nikad nije dirao mobilni razvoj sada može objaviti mobilnu aplikaciju. Netko iz svijeta C# može napisati igru u Godotu ili program na Solani.</li>
+  <li><strong>Resursi.</strong> Dizajn, tekstovi, ikone, prijevodi na desetak jezika: stvari za koje su nekad trebali dizajner, pisac i budžet za prijevod.</li>
+  <li><strong>Tehnologija.</strong> Jezici, frameworkovi i platforme koji su bili izvan dosega jer je njihovo učenje trajalo mjesecima, a ne satima.</li>
+  <li><strong>Funkcionalnosti.</strong> Prijava putem Googlea ili Applea, online plaćanja, napredni online uređivači, pretraživanje, obavijesti e-poštom: funkcionalnosti koje su nekad same bile cijeli projekti sada se na stranicu dodaju u jednom poslijepodnevu.</li>
+</ul>
+
+<p>Dakle, pitanje nije „tko će to održavati?“. Osoba koja je to izgradila često je najbolje pozicionirana da to i održava, jer joj umjetna inteligencija pomaže i u tome.</p>
+
+<h2>Drugo: umjetna inteligencija nije samo pisanje koda</h2>
+
+<p>Pritužba prešutno pretpostavlja da doprinos umjetne inteligencije završava kad se kod prevede. Time promašuje dio koji me, iskreno, najviše iznenadio.</p>
+
+<p>Pisanje koda nikad nije bio jedini zid između programera i živog proizvoda. Veći zid bilo je sve oko koda:</p>
+<ul>
+  <li>konfiguriranje usluga u oblaku i njihovih dozvola</li>
+  <li>pisanje YAML-a za build pipelineove i implementacije</li>
+  <li>DNS, domene, TLS certifikati</li>
+  <li>connection stringovi, tajne, vatrozidi, mrežna pravila</li>
+  <li>kontejneri, zakazani poslovi, spremnici za pohranu, nadzor</li>
+</ul>
+
+<p>Većina programera zna vrlo malo o tim stvarima i to nikad nije bio osobni nedostatak. U tipičnoj tvrtki sve je to pripadalo drugim timovima: infrastrukturi, mreži, sigurnosti, DevOpsu, DBA-ovima. Posao programera bio je napisati kod i zatim otvarati tikete.</p>
+
+<p>Umjetna inteligencija je to promijenila. Vodi programera kroz Dockerfile, naredbu za implementaciju, DNS zapis, certifikat, pravilo vatrozida. Objašnjava zašto je svaki korak potreban. Kad nešto ne uspije, pročita grešku i predloži rješenje. Programer više nije putnik u vlastitoj implementaciji.</p>
+
+<h2>Prototip je uvijek bio moguć. Izlazak u produkciju nije.</h2>
+
+<p>To je razlika koju priča o vikendu preskače.</p>
+
+<p>Programeri su uvijek mogli napraviti prototip koji radi. Talentirani ljudi slažu stvari vikendom otkad postoje vikendi. Ono što nisu mogli sami bio je izlazak u produkciju. Za to je trebao lanac drugih ljudi: netko tko će osigurati poslužitelj, netko tko će otvoriti port, netko tko će izdati certifikat, netko tko će odobriti implementaciju. Svaka karika bila je tiket, sastanak, čekanje.</p>
+
+<p>Zato je toliko dobrih prototipova umrlo na laptopu. Ne zato što je kod bio loš, nego zato što je put do produkcije vodio kroz tuđe redove čekanja.</p>
+
+<p>Umjetna inteligencija uklonila je većinu tog puta. Programer sada može uzeti ono što je izgradio i sam to pokrenuti u produkciji, na infrastrukturi koju je konfigurirao i razumije, bez da ikoga moli da mu to osposobi.</p>
+
+<h2>Treće: kod je bolji od samog početka</h2>
+
+<p>Mrzitelji umjetne inteligencije zamišljaju njezin rezultat kao brzu krpariju koju će netko kasnije morati prepisati. Ignoriraju, ili jednostavno zaboravljaju, što umjetna inteligencija zapravo donosi: puno bolji kod od prve verzije.</p>
+
+<p>Prije nego što išta napiše, umjetna inteligencija već razmišlja o obliku rješenja. Bira odgovarajuće obrasce za posao: pravilnu podjelu na slojeve, parametrizirani pristup podacima, razumno rukovanje greškama, konfiguraciju izvan koda. Razmišlja o sigurnosti i privatnosti prije nego što se išta izgradi: koji se podaci prikupljaju, tko ih može vidjeti, gdje stoje tajne, što treba šifrirati, što se uopće ne bi smjelo pohranjivati. U starom svijetu ta su se pitanja često pojavljivala tek kad je prva verzija već radila, kad je promjena odgovora bila skupa.</p>
+
+<p>Zato je stara faza prototipa imala smisla, a više nema. Prototip je bio skica za bacanje jer se od prve verzije očekivalo da bude gruba. Kad prva verzija počinje s pravim obrascima i pravim zaštitama, nema se što baciti.</p>
+
+<h2>Sigurnost se seli u prvi redak koda</h2>
+
+<p>Drugi prigovor mrzitelja umjetne inteligencije je sigurnost, i to je uglavnom inercija. Nešto izgrađeno u dva dana čini se previše svježim da bi bilo sigurno. Zato pretpostavljaju da to nikad nije pregledano, učvršćeno ni provjereno, samo zato što je bilo brzo.</p>
+
+<p>Ta pretpostavka dolazi iz starog svijeta, u kojem je brzina značila skraćivanje puta, a pregled je bio zaseban korak koji je dolazio kasnije. S umjetnom inteligencijom to nije zaseban korak. Ona te provjere primjenjuje u svakom trenutku dok proizvodi kod, a ne jednom na kraju. Klasične pogreške označava dok piše:</p>
+
+<ul>
+  <li>SQL složen lijepljenjem stringova umjesto parametara</li>
+  <li>lozinke i API ključevi zalijepljeni u kod ili konfiguraciju</li>
+  <li>endpointi koji su zaboravili provjeriti tko ih poziva</li>
+  <li>spremnici za pohranu, baze podataka ili portovi otvoreni cijelom internetu</li>
+  <li>dozvole u oblaku puno šire nego što usluzi treba</li>
+  <li>biblioteke s poznatim ranjivostima</li>
+</ul>
+
+<p>A budući da ista umjetna inteligencija pomaže s YAML-om, DNS-om i vatrozidom, pregledava i njih. Infrastruktura koja je nekad propadala između timova sada dobiva istu pažnju kao kod.</p>
+
+<p>Dakle, sigurnost više nije rampa na kraju projekta. Ugrađena je od prvog retka, i upravo to čini razumnim prijeći od ideje do produkcije u jednom potezu.</p>
+
+<h2>Pravi rizik je drugdje</h2>
+
+<p>Ništa od ovoga ne znači da je produkcija laka ili da disciplina nije važna. Sigurnost, kontrola troškova, sigurnosne kopije i nadzor i dalje traže pravo promišljanje, a umjetna inteligencija koja vam pomaže da ih konfigurirate može vam pomoći i da ih konfigurirate loše ako ne postavite prava pitanja.</p>
+
+<p>Ali to je razlog da preuzmete cijelu stvar, a ne da je predate drugome. Najzdravija verzija budućnosti nije „umjetna inteligencija izgradi, a netko drugi pati“. To je programer koji gradi, objavljuje i održava sustav, dok umjetna inteligencija pokriva dijelove koji su nekad pripadali pet drugih timova.</p>
+
+<p class="answer"><strong>S umjetnom inteligencijom više nema faze prototipa. Programeri idu od ideje do produkcije u jednom potezu i sami to održavaju.</strong></p>

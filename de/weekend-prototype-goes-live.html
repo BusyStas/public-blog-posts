@@ -1,0 +1,83 @@
+<h2>Die Klage, die ich immer wieder höre</h2>
+
+<p>In Entwicklerkreisen macht eine Geschichte die Runde, meist mit einem Seufzer erzählt. Jemand baut mit KI an einem Wochenende einen funktionierenden Prototyp. Am Montag geht er ins Büro des CTO und bittet darum, ihn in Produktion zu bringen. Und dann bleibt es an jemand anderem hängen, ihn produktionsreif zu machen, abzusichern und die nächsten Jahre zu betreuen.</p>
+
+<p>KI-Hasser erzählen diese Geschichte als Warnung vor KI. Ich finde, sie liegt bei KI falsch, und zwar in dreierlei Hinsicht.</p>
+
+<h2>Erstens: Es gibt keinen „jemand anderen“</h2>
+
+<p>Die Geschichte setzt eine Aufteilung voraus, die KI gerade still und leise auflöst. Früher war diese Aufteilung sinnvoll. Entwickler schrieben den Code, und es war schlicht unpraktisch, dass sie sich auch noch um die Infrastruktur kümmerten: Server, Netzwerke, Deployments, Zertifikate. Diese Arbeit gehörte anderen Leuten, oft mehreren getrennten Teams.</p>
+
+<p>KI ändert das. Sie kann Programmierer unterstützen und sie durch die gesamte Einrichtung der Infrastruktur führen, sodass sie den Schritt in die Produktion jetzt selbst machen können. Wer am meisten aus KI herausholt, wirft keine Prototypen über den Zaun. Diese Leute bauen die Software, bringen sie live und betreiben sie selbst.</p>
+
+<p>Und was sie bauen, ist die eigentliche Veränderung. Entwickler können jetzt Software erstellen, die sie früher schlicht nicht hätten bauen können. Nicht aus Faulheit, sondern aus sehr praktischen Gründen:</p>
+<ul>
+  <li><strong>Fähigkeiten.</strong> Ein Backend-Entwickler, der nie Mobile angefasst hat, kann jetzt eine mobile App veröffentlichen. Jemand aus der C#-Welt kann ein Godot-Spiel oder ein Solana-Programm schreiben.</li>
+  <li><strong>Ressourcen.</strong> Design, Texte, Icons, Übersetzungen in ein Dutzend Sprachen: Dinge, für die man früher einen Designer, einen Texter und ein Übersetzungsbudget brauchte.</li>
+  <li><strong>Technologie.</strong> Sprachen, Frameworks und Plattformen, die außer Reichweite waren, weil man Monate statt Stunden brauchte, um sie zu lernen.</li>
+  <li><strong>Funktionen.</strong> Anmeldung mit Google oder Apple, Online-Zahlungen, umfangreiche Online-Editoren, Suche, E-Mail-Benachrichtigungen: Funktionen, die früher jeweils ein eigenes Projekt waren, kommen jetzt an einem Nachmittag auf eine Website.</li>
+</ul>
+
+<p>Die Frage ist also nicht: „Wer wird das betreuen?“ Die Person, die es gebaut hat, ist oft am besten dafür aufgestellt, weil KI ihr auch dabei hilft.</p>
+
+<h2>Zweitens: KI schreibt nicht nur Code</h2>
+
+<p>Die Klage geht stillschweigend davon aus, dass der Beitrag der KI endet, sobald der Code kompiliert. Damit übersieht sie den Teil, der mich ehrlich gesagt am meisten überrascht hat.</p>
+
+<p>Code zu schreiben war nie die einzige Mauer zwischen einem Entwickler und einem Live-Produkt. Die größere Mauer war alles rund um den Code:</p>
+<ul>
+  <li>Cloud-Dienste und ihre Berechtigungen konfigurieren</li>
+  <li>YAML für Build-Pipelines und Deployments schreiben</li>
+  <li>DNS, Domains, TLS-Zertifikate</li>
+  <li>Connection Strings, Secrets, Firewalls, Netzwerkregeln</li>
+  <li>Container, geplante Jobs, Storage-Buckets, Monitoring</li>
+</ul>
+
+<p>Die meisten Entwickler wissen darüber sehr wenig, und das war nie ein persönliches Versagen. In einem typischen Unternehmen gehörte all das anderen Teams: Infrastruktur, Netzwerk, Sicherheit, DevOps, DBAs. Die Aufgabe des Entwicklers war, den Code zu schreiben und dann Tickets aufzumachen.</p>
+
+<p>KI hat das verändert. Sie führt den Entwickler durch das Dockerfile, den Deployment-Befehl, den DNS-Eintrag, das Zertifikat, die Firewall-Regel. Sie erklärt, warum jeder Schritt nötig ist. Wenn etwas fehlschlägt, liest sie den Fehler und schlägt die Lösung vor. Der Entwickler ist kein Beifahrer mehr in seinem eigenen Deployment.</p>
+
+<h2>Ein Prototyp war immer möglich. Live gehen nicht.</h2>
+
+<p>Das ist der Unterschied, den die Wochenend-Geschichte überspringt.</p>
+
+<p>Entwickler konnten schon immer einen funktionierenden Prototyp bauen. Talentierte Leute basteln am Wochenende, seit es Wochenenden gibt. Was sie allein nicht konnten, war live gehen. Dafür brauchte es eine Kette anderer Menschen: jemanden, der einen Server bereitstellt, jemanden, der einen Port öffnet, jemanden, der ein Zertifikat ausstellt, jemanden, der ein Deployment genehmigt. Jedes Glied war ein Ticket, ein Meeting, eine Wartezeit.</p>
+
+<p>Deshalb sind so viele gute Prototypen auf einem Laptop gestorben. Nicht weil der Code schlecht war, sondern weil der Weg in die Produktion durch die Warteschlangen anderer Leute führte.</p>
+
+<p>KI hat den größten Teil dieses Weges beseitigt. Ein Entwickler kann jetzt das, was er gebaut hat, selbst in Produktion betreiben, auf einer Infrastruktur, die er konfiguriert hat und versteht, ohne jemanden bitten zu müssen, es für ihn lauffähig zu machen.</p>
+
+<h2>Drittens: Der Code ist von Anfang an besser</h2>
+
+<p>KI-Hasser stellen sich das Ergebnis von KI als schnellen Hack vor, den später jemand neu schreiben muss. Sie ignorieren oder vergessen schlicht, was KI tatsächlich bringt: viel besseren Code ab der allerersten Version.</p>
+
+<p>Bevor sie irgendetwas schreibt, denkt KI bereits über die Form der Lösung nach. Sie wählt passende Muster für die Aufgabe: saubere Schichten, parametrisierten Datenzugriff, vernünftige Fehlerbehandlung, Konfiguration außerhalb des Codes. Sie denkt an Sicherheit und Datenschutz, bevor irgendetwas gebaut wird: welche Daten erhoben werden, wer sie sehen darf, wo Secrets liegen, was verschlüsselt werden muss, was gar nicht gespeichert werden sollte. In der alten Welt kamen diese Fragen oft erst auf, als die erste Version schon lief und eine andere Antwort teuer war.</p>
+
+<p>Deshalb war die alte Prototyp-Phase sinnvoll und ist es heute nicht mehr. Ein Prototyp war ein Wegwerf-Entwurf, weil man von der ersten Version erwartete, dass sie grob ist. Wenn die erste Version schon mit den richtigen Mustern und den richtigen Schutzmaßnahmen beginnt, gibt es nichts wegzuwerfen.</p>
+
+<h2>Sicherheit rückt in die erste Codezeile</h2>
+
+<p>Der andere Einwand der KI-Hasser ist die Sicherheit, und er ist vor allem Trägheit. Etwas, das in zwei Tagen gebaut wurde, wirkt zu frisch, um sicher zu sein. Also nehmen sie an, es sei nie geprüft, nie gehärtet, nie kontrolliert worden, einfach weil es schnell ging.</p>
+
+<p>Diese Annahme stammt aus der alten Welt, in der Tempo hieß, Abkürzungen zu nehmen, und die Prüfung ein eigener Schritt war, der später kam. Mit KI ist es kein eigener Schritt. KI wendet diese Prüfungen in jedem Moment an, in dem sie Code erzeugt, nicht einmal am Ende. Sie markiert die klassischen Fehler schon beim Schreiben:</p>
+
+<ul>
+  <li>SQL, das durch Aneinanderhängen von Strings statt mit Parametern gebaut wird</li>
+  <li>Passwörter und API-Schlüssel, die in Code oder Konfiguration stehen</li>
+  <li>Endpoints, die vergessen haben zu prüfen, wer sie aufruft</li>
+  <li>Storage-Buckets, Datenbanken oder Ports, die für das ganze Internet offen sind</li>
+  <li>Cloud-Berechtigungen, die viel weiter gehen, als der Dienst braucht</li>
+  <li>Bibliotheken mit bekannten Schwachstellen</li>
+</ul>
+
+<p>Und weil dieselbe KI beim YAML, beim DNS und bei der Firewall hilft, prüft sie auch diese. Die Infrastruktur, die früher zwischen den Teams durchrutschte, bekommt jetzt dieselbe Aufmerksamkeit wie der Code.</p>
+
+<p>Sicherheit ist also kein Tor mehr am Ende des Projekts. Sie ist ab der ersten Zeile eingebaut, und genau das macht es vernünftig, in einem Zug von der Idee in die Produktion zu gehen.</p>
+
+<h2>Das echte Risiko ist ein anderes</h2>
+
+<p>Nichts davon heißt, dass Produktion einfach ist oder Disziplin keine Rolle spielt. Sicherheit, Kostenkontrolle, Backups und Monitoring brauchen weiterhin echtes Nachdenken, und eine KI, die beim Konfigurieren hilft, kann auch beim schlechten Konfigurieren helfen, wenn man nicht die richtigen Fragen stellt.</p>
+
+<p>Aber das ist ein Grund, das Ganze selbst zu verantworten, nicht es abzugeben. Die gesündeste Version der Zukunft ist nicht „KI baut es, jemand anderes leidet“. Es ist der Entwickler, der es baut, ausliefert und am Laufen hält, während KI die Teile abdeckt, die früher fünf anderen Teams gehörten.</p>
+
+<p class="answer"><strong>Mit KI gibt es keine Prototyp-Phase mehr. Entwickler gehen in einem Zug von der Idee in die Produktion und halten es selbst am Laufen.</strong></p>

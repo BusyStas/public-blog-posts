@@ -1,0 +1,83 @@
+<h2>A reclamação que continuo ouvindo</h2>
+
+<p>Circula uma história nos meios de engenharia, geralmente contada com um suspiro. Alguém usa IA para criar um protótipo funcional durante o fim de semana. Na segunda-feira, entra na sala do CTO e pede para colocá-lo em produção. E depois outra pessoa fica encarregada de levá-lo à produção, reforçá-lo e dar suporte a ele pelos próximos anos.</p>
+
+<p>Quem odeia IA conta essa história como um alerta sobre a IA. Acho que ela entende a IA errado, de três formas.</p>
+
+<h2>Primeiro: não existe «outra pessoa»</h2>
+
+<p>A história pressupõe uma divisão que a IA está apagando silenciosamente. No passado, essa divisão fazia sentido. Desenvolvedores escreviam o código, e simplesmente não era prático que também cuidassem da infraestrutura: servidores, redes, deploys, certificados. Esse trabalho cabia a outras pessoas, muitas vezes a várias equipes separadas.</p>
+
+<p>A IA muda isso. Ela pode auxiliar os programadores e conduzi-los por toda a configuração da infraestrutura, de modo que colocar no ar agora é algo que os próprios programadores conseguem fazer. Quem mais aproveita a IA não joga protótipos por cima do muro. Essas pessoas constroem o software, colocam no ar e operam por conta própria.</p>
+
+<p>E o que elas constroem é a verdadeira mudança. Desenvolvedores agora conseguem produzir softwares que antes simplesmente não conseguiriam. Não por preguiça, mas por razões bem práticas:</p>
+<ul>
+  <li><strong>Habilidades.</strong> Um desenvolvedor de backend que nunca mexeu com mobile agora pode lançar um app. Alguém de C# pode escrever um jogo em Godot ou um programa em Solana.</li>
+  <li><strong>Recursos.</strong> Design, textos, ícones, traduções para uma dúzia de idiomas: coisas que antes exigiam um designer, um redator e um orçamento de tradução.</li>
+  <li><strong>Tecnologia.</strong> Linguagens, frameworks e plataformas que estavam fora de alcance porque aprendê-los levava meses, não horas.</li>
+  <li><strong>Funcionalidades.</strong> Login com Google ou Apple, pagamentos online, editores online completos, busca, notificações por e-mail: funcionalidades que antes eram projetos inteiros por si só e agora entram num site em uma tarde.</li>
+</ul>
+
+<p>Então a pergunta não é «quem vai dar suporte a isso?». Quem construiu muitas vezes é a pessoa mais bem posicionada para dar suporte, porque a IA também ajuda nisso.</p>
+
+<h2>Segundo: a IA não serve só para escrever código</h2>
+
+<p>A reclamação pressupõe em silêncio que a contribuição da IA termina quando o código compila. Isso ignora a parte que, sinceramente, mais me surpreendeu.</p>
+
+<p>Escrever código nunca foi o único muro entre um desenvolvedor e um produto no ar. O muro maior era tudo ao redor do código:</p>
+<ul>
+  <li>configurar serviços de nuvem e suas permissões</li>
+  <li>escrever YAML para pipelines de build e deploys</li>
+  <li>DNS, domínios, certificados TLS</li>
+  <li>connection strings, segredos, firewalls, regras de rede</li>
+  <li>contêineres, jobs agendados, buckets de armazenamento, monitoramento</li>
+</ul>
+
+<p>A maioria dos desenvolvedores sabe muito pouco sobre essas coisas, e isso nunca foi uma falha pessoal. Numa empresa típica, tudo isso pertencia a outras equipes: infraestrutura, redes, segurança, DevOps, DBAs. O trabalho do desenvolvedor era escrever o código e depois abrir chamados.</p>
+
+<p>A IA mudou isso. Ela conduz o desenvolvedor pelo Dockerfile, pelo comando de deploy, pelo registro DNS, pelo certificado, pela regra de firewall. Explica por que cada passo é necessário. Quando algo falha, lê o erro e sugere a correção. O desenvolvedor deixou de ser passageiro no próprio deploy.</p>
+
+<h2>Um protótipo sempre foi possível. Entrar no ar, não.</h2>
+
+<p>Essa é a distinção que a história do fim de semana pula.</p>
+
+<p>Desenvolvedores sempre conseguiram construir um protótipo funcional. Gente talentosa monta coisas nos fins de semana desde que existem fins de semana. O que não conseguiam fazer sozinhos era entrar no ar. Para isso era preciso uma cadeia de outras pessoas: alguém para provisionar um servidor, alguém para abrir uma porta, alguém para emitir um certificado, alguém para aprovar um deploy. Cada elo era um chamado, uma reunião, uma espera.</p>
+
+<p>Por isso tantos bons protótipos morreram num notebook. Não porque o código fosse ruim, mas porque o caminho até a produção passava pelas filas de outras pessoas.</p>
+
+<p>A IA removeu a maior parte desse caminho. Um desenvolvedor agora pode pegar o que construiu e rodar em produção por conta própria, numa infraestrutura que ele configurou e entende, sem pedir a ninguém que faça funcionar por ele.</p>
+
+<h2>Terceiro: o código é melhor desde o começo</h2>
+
+<p>Quem odeia IA imagina o resultado dela como uma gambiarra rápida que alguém terá de reescrever depois. Ignora, ou simplesmente esquece, o que a IA realmente traz: um código muito melhor desde a primeira versão.</p>
+
+<p>Antes de escrever qualquer coisa, a IA já pensa no formato da solução. Escolhe padrões adequados para o trabalho: camadas bem definidas, acesso a dados parametrizado, tratamento de erros sensato, configuração fora do código. Pensa em segurança e privacidade antes de construir qualquer coisa: quais dados são coletados, quem pode vê-los, onde ficam os segredos, o que deve ser criptografado, o que nem deveria ser armazenado. No mundo antigo, essas perguntas muitas vezes só surgiam quando a primeira versão já estava rodando, e mudar a resposta saía caro.</p>
+
+<p>É por isso que a antiga fase de protótipo fazia sentido e não faz mais. Um protótipo era um rascunho descartável porque se esperava que a primeira versão fosse tosca. Quando a primeira versão já começa com os padrões certos e as proteções certas, não há nada para jogar fora.</p>
+
+<h2>A segurança vai para a primeira linha de código</h2>
+
+<p>A outra objeção de quem odeia IA é a segurança, e ela é principalmente inércia. Algo construído em dois dias parece novo demais para ser seguro. Então presumem que nunca foi revisado, nunca foi reforçado, nunca foi verificado, só porque foi rápido.</p>
+
+<p>Essa suposição vem do mundo antigo, em que velocidade significava cortar caminho e a revisão era uma etapa separada que vinha depois. Com a IA, não é uma etapa separada. A IA aplica essas verificações a cada momento em que produz código, não uma vez no final. Ela aponta os erros clássicos enquanto escreve:</p>
+
+<ul>
+  <li>SQL montado colando strings em vez de usar parâmetros</li>
+  <li>senhas e chaves de API coladas no código ou na configuração</li>
+  <li>endpoints que esqueceram de verificar quem está chamando</li>
+  <li>buckets de armazenamento, bancos de dados ou portas abertos para toda a internet</li>
+  <li>permissões de nuvem muito mais amplas do que o serviço precisa</li>
+  <li>bibliotecas com vulnerabilidades conhecidas</li>
+</ul>
+
+<p>E como a mesma IA ajuda com o YAML, o DNS e o firewall, ela revisa esses também. A infraestrutura que antes ficava entre equipes agora recebe a mesma atenção que o código.</p>
+
+<p>Então a segurança não é mais um portão no fim do projeto. Ela está embutida desde a primeira linha, e é exatamente isso que torna razoável ir da ideia à produção de uma vez só.</p>
+
+<h2>O risco real é outro</h2>
+
+<p>Nada disso significa que produção é fácil ou que disciplina não importa. Segurança, controle de custos, backups e monitoramento ainda exigem reflexão de verdade, e uma IA que ajuda a configurá-los também pode ajudar a configurá-los mal se você não fizer as perguntas certas.</p>
+
+<p>Mas isso é motivo para assumir o todo, não para repassar a outro. A versão mais saudável do futuro não é «a IA constrói e outra pessoa sofre». É o desenvolvedor que constrói, publica e mantém funcionando, com a IA cobrindo as partes que antes pertenciam a cinco outras equipes.</p>
+
+<p class="answer"><strong>Com a IA, não existe mais fase de protótipo. Os desenvolvedores vão da ideia à produção de uma vez só, e mantêm tudo funcionando por conta própria.</strong></p>
