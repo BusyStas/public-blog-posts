@@ -2,55 +2,107 @@
   "posts": {
     "weekend-prototype-goes-live": {
       "title": "Von der Idee in die Produktion, in einem Zug",
-      "summary": "KI hat mehr getan, als Prototypen zu beschleunigen. Sie führt Entwickler durch Cloud-Konfiguration, YAML, Zertifikate und Netzwerk, sodass es keine eigene Prototyp-Phase mehr gibt: Sie bauen, liefern aus und betreiben selbst."
+      "summary": "KI hat mehr getan, als Prototypen zu beschleunigen. Sie führt Entwickler durch Cloud-Konfiguration, YAML, Zertifikate und Netzwerk, sodass es keine eigene Prototyp-Phase mehr gibt: Sie bauen, liefern aus und betreiben selbst.",
+      "hashtags": [
+        "#KI",
+        "#Produktion"
+      ]
     },
     "ai-wont-kill-left-navigation-bar": {
       "title": "Warum KI die linke Navigationsleiste nicht abschaffen wird",
-      "summary": "Reine Chat-Oberflächen klingen modern, doch ein Menü ist die Sitemap, die Nutzer brauchen. Warum KI innerhalb der Navigation arbeiten sollte, mit Lehren aus Sprachbefehlen, Notion und Claude."
+      "summary": "Reine Chat-Oberflächen klingen modern, doch ein Menü ist die Sitemap, die Nutzer brauchen. Warum KI innerhalb der Navigation arbeiten sollte, mit Lehren aus Sprachbefehlen, Notion und Claude.",
+      "hashtags": [
+        "#KI",
+        "#Benutzerführung"
+      ]
     },
     "small-business-website-with-claude": {
       "title": "Eine Website für Ihr kleines Unternehmen kostete früher Tausende. Heute kostet sie etwa 430 Dollar im Jahr.",
-      "summary": "Heute schreibt eine KI den Code, und die Cloud hostet die Seite für wenig Geld. Eine Schritt-für-Schritt-Anleitung für Fotografen, Nachhilfelehrer, Coaches und Tagesmütter: eine echte Website für etwa 430 Dollar im Jahr."
+      "summary": "Heute schreibt eine KI den Code, und die Cloud hostet die Seite für wenig Geld. Eine Schritt-für-Schritt-Anleitung für Fotografen, Nachhilfelehrer, Coaches und Tagesmütter: eine echte Website für etwa 430 Dollar im Jahr.",
+      "hashtags": [
+        "#Website",
+        "#Kleinunternehmen"
+      ]
     },
     "can-postgres-replace-sql-server": {
       "title": "Kann Postgres Microsoft SQL Server ersetzen?",
-      "summary": "Die Datenbankwahl für ein neues Projekt auf der grünen Wiese: wo Postgres und SQL Server jeweils gewinnen, warum CI/CD mehr entscheidet als Funktionen und was eine 20-GB-Datenbank in Azure wirklich kostet."
+      "summary": "Die Datenbankwahl für ein neues Projekt auf der grünen Wiese: wo Postgres und SQL Server jeweils gewinnen, warum CI/CD mehr entscheidet als Funktionen und was eine 20-GB-Datenbank in Azure wirklich kostet.",
+      "hashtags": [
+        "#Datenbank",
+        "#Kosten"
+      ]
     },
     "business-logic-in-stored-procedures": {
       "title": "Was KI von Geschäftslogik in gespeicherten SQL-Prozeduren hält",
-      "summary": "Logik, die Daten formt, gehört in die Datenbank: mengenbasierte Geschwindigkeit, einfaches Debugging, Deployment über Git und ein reales Beispiel, das die Datenbankkosten mit einer täglichen Datei in Cloudflare R2 niedrig hält."
+      "summary": "Logik, die Daten formt, gehört in die Datenbank: mengenbasierte Geschwindigkeit, einfaches Debugging, Deployment über Git und ein reales Beispiel, das die Datenbankkosten mit einer täglichen Datei in Cloudflare R2 niedrig hält.",
+      "hashtags": [
+        "#Geschäftslogik",
+        "#Datenbank"
+      ]
     },
     "ai-feature-trap": {
       "title": "Die KI-Feature-Falle: Wenn Nutzerlizenzen auf Token-Rechnungen treffen",
-      "summary": "KI soll Kosten senken, doch Unternehmen, die sie in Festpreis-Produkte einbauen, sehen ihre Rechnung mit jedem Klick wachsen. Wer sich angepasst hat, wer nicht kann und wie man den nächsten Preisdruck erkennt."
+      "summary": "KI soll Kosten senken, doch Unternehmen, die sie in Festpreis-Produkte einbauen, sehen ihre Rechnung mit jedem Klick wachsen. Wer sich angepasst hat, wer nicht kann und wie man den nächsten Preisdruck erkennt.",
+      "hashtags": [
+        "#KI",
+        "#Preise"
+      ]
     },
     "digital-nomad-visas-us-citizens-2026": {
       "title": "Digitale-Nomaden-Visa für US-Bürger (2026)",
-      "summary": "Wie Visa für digitale Nomaden für Amerikaner funktionieren, die ihren US-Job oder ihre US-Kunden behalten, und wie Spanien, Portugal, Thailand, Panama, Estland, Vietnam und Singapur im Vergleich abschneiden."
+      "summary": "Wie Visa für digitale Nomaden für Amerikaner funktionieren, die ihren US-Job oder ihre US-Kunden behalten, und wie Spanien, Portugal, Thailand, Panama, Estland, Vietnam und Singapur im Vergleich abschneiden.",
+      "hashtags": [
+        "#DigitaleNomaden",
+        "#Visum"
+      ]
     },
     "free-cloud-tiers": {
       "title": "Auf Schnäppchenjagd in den Wolken",
-      "summary": "Die dauerhaft kostenlosen Angebote, auf denen sich aufbauen lässt: Azure für eine kostenlose SQL-Datenbank, Google Cloud Run für Web-Apps, AWS als Serverless-Kleber, dazu ein Vergleich mit Oracle und Cloudflare."
+      "summary": "Die dauerhaft kostenlosen Angebote, auf denen sich aufbauen lässt: Azure für eine kostenlose SQL-Datenbank, Google Cloud Run für Web-Apps, AWS als Serverless-Kleber, dazu ein Vergleich mit Oracle und Cloudflare.",
+      "hashtags": [
+        "#Cloud",
+        "#Kostenlos"
+      ]
     },
     "invisible-wallet-business": {
       "title": "Das Geschäft mit der unsichtbaren Wallet: Privy, Stripe und wem der Rest gehört",
-      "summary": "Die Krypto-Wallets, die die meisten Menschen nutzen werden, sind die, die sie nie zu Gesicht bekommen. Wer sie baut, wem sie jetzt gehören und wie schnell Privy, der Marktführer innerhalb von Stripe, wächst."
+      "summary": "Die Krypto-Wallets, die die meisten Menschen nutzen werden, sind die, die sie nie zu Gesicht bekommen. Wer sie baut, wem sie jetzt gehören und wie schnell Privy, der Marktführer innerhalb von Stripe, wächst.",
+      "hashtags": [
+        "#Wallet",
+        "#Zahlungen"
+      ]
     },
     "phone-couldnt-buy-coffee": {
       "title": "Der Tag, an dem mein Handy keinen Kaffee kaufen konnte",
-      "summary": "Feldnotizen zum Bezahlen im Ausland aus Polen, der Türkei und Moldau: wo eine gute Karte nicht mehr funktioniert, warum Taxis Offline-Zahlungen brauchen und welche Reise-App jemand bauen sollte."
+      "summary": "Feldnotizen zum Bezahlen im Ausland aus Polen, der Türkei und Moldau: wo eine gute Karte nicht mehr funktioniert, warum Taxis Offline-Zahlungen brauchen und welche Reise-App jemand bauen sollte.",
+      "hashtags": [
+        "#Kaffee",
+        "#Zahlungen"
+      ]
     },
     "write-code-on-solana": {
       "title": "Alles, was du brauchst, um Code auf Solana zu schreiben",
-      "summary": "Was Solana ist, was seine Programme können und was nicht, und das Werkzeug, um sie zu bauen: Rust, Agave, Anchor, LiteSVM, Surfpool, Trident und verifizierte Builds."
+      "summary": "Was Solana ist, was seine Programme können und was nicht, und das Werkzeug, um sie zu bauen: Rust, Agave, Anchor, LiteSVM, Surfpool, Trident und verifizierte Builds.",
+      "hashtags": [
+        "#Blockchain",
+        "#Programmieren"
+      ]
     },
     "smartest-developer": {
       "title": "Hör auf, deinem klügsten Entwickler zu sagen, was er tun soll",
-      "summary": "Wir stellen kluge Menschen und KI wegen ihres Urteilsvermögens ein und diktieren dann jede Entscheidung. Gib ihnen stattdessen das Ziel, die Rahmenbedingungen und die Definition von fertig."
+      "summary": "Wir stellen kluge Menschen und KI wegen ihres Urteilsvermögens ein und diktieren dann jede Entscheidung. Gib ihnen stattdessen das Ziel, die Rahmenbedingungen und die Definition von fertig.",
+      "hashtags": [
+        "#Entwickler",
+        "#Führung"
+      ]
     },
     "ai-price-collapse": {
       "title": "Macht KI alles billiger? Wer gewinnt, wer verliert",
-      "summary": "KI lässt den Preis von Kopfarbeit einbrechen, nicht aber den von Land, Lizenzen oder körperlicher Arbeit. Für Anleger lautet die Frage, wer die Ersparnis behält."
+      "summary": "KI lässt den Preis von Kopfarbeit einbrechen, nicht aber den von Land, Lizenzen oder körperlicher Arbeit. Für Anleger lautet die Frage, wer die Ersparnis behält.",
+      "hashtags": [
+        "#KI",
+        "#Wirtschaft"
+      ]
     }
   }
 }

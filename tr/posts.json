@@ -2,55 +2,107 @@
   "posts": {
     "weekend-prototype-goes-live": {
       "title": "Fikirden üretime, tek seferde",
-      "summary": "Yapay zekâ prototipleri hızlandırmaktan fazlasını yaptı. Geliştiricileri bulut yapılandırması, YAML, sertifikalar ve ağ ayarlarında yönlendiriyor; artık ayrı bir prototip aşaması yok: kendileri yapıyor, yayına alıyor ve işletiyorlar."
+      "summary": "Yapay zekâ prototipleri hızlandırmaktan fazlasını yaptı. Geliştiricileri bulut yapılandırması, YAML, sertifikalar ve ağ ayarlarında yönlendiriyor; artık ayrı bir prototip aşaması yok: kendileri yapıyor, yayına alıyor ve işletiyorlar.",
+      "hashtags": [
+        "#YapayZeka",
+        "#Yayınlama"
+      ]
     },
     "ai-wont-kill-left-navigation-bar": {
       "title": "Yapay Zeka Sol Gezinme Çubuğunu Neden Öldürmeyecek",
-      "summary": "Yalnızca sohbetten oluşan arayüzler modern görünür, ancak menü kullanıcıların ihtiyaç duyduğu site haritasıdır. Yapay zekanın neden gezinmenin içinde çalışması gerektiği; sesli komutlar, Notion ve Claude'dan dersler."
+      "summary": "Yalnızca sohbetten oluşan arayüzler modern görünür, ancak menü kullanıcıların ihtiyaç duyduğu site haritasıdır. Yapay zekanın neden gezinmenin içinde çalışması gerektiği; sesli komutlar, Notion ve Claude'dan dersler.",
+      "hashtags": [
+        "#YapayZeka",
+        "#KullanıcıDeneyimi"
+      ]
     },
     "small-business-website-with-claude": {
       "title": "Küçük işletmeniz için bir web sitesi eskiden binlerce dolara mal olurdu. Şimdi yılda yaklaşık 430 dolar.",
-      "summary": "Artık kodu bir yapay zekâ yazıyor ve bulut barındırmayı çok ucuza getiriyor. Fotoğrafçılar, özel öğretmenler, koçlar ve evde çocuk bakımı yapanlar için adım adım rehber: yılda yaklaşık 430 dolara gerçek bir web sitesi."
+      "summary": "Artık kodu bir yapay zekâ yazıyor ve bulut barındırmayı çok ucuza getiriyor. Fotoğrafçılar, özel öğretmenler, koçlar ve evde çocuk bakımı yapanlar için adım adım rehber: yılda yaklaşık 430 dolara gerçek bir web sitesi.",
+      "hashtags": [
+        "#WebSitesi",
+        "#KOBİ"
+      ]
     },
     "can-postgres-replace-sql-server": {
       "title": "Postgres, Microsoft SQL Server'ın yerini alabilir mi?",
-      "summary": "Sıfırdan yeni bir proje için veritabanı seçmek: Postgres ve SQL Server nerede kazanır, CI/CD neden özelliklerden daha belirleyicidir ve Azure'da 20 GB'lık bir veritabanı gerçekte ne kadar tutar."
+      "summary": "Sıfırdan yeni bir proje için veritabanı seçmek: Postgres ve SQL Server nerede kazanır, CI/CD neden özelliklerden daha belirleyicidir ve Azure'da 20 GB'lık bir veritabanı gerçekte ne kadar tutar.",
+      "hashtags": [
+        "#VeriTabanı",
+        "#Maliyet"
+      ]
     },
     "business-logic-in-stored-procedures": {
       "title": "Yapay Zekâ, SQL Saklı Yordamlarındaki İş Mantığı Hakkında Ne Düşünüyor?",
-      "summary": "Veriyi şekillendiren mantık veritabanına aittir: küme tabanlı hız, kolay hata ayıklama, Git ile dağıtım ve Cloudflare R2'deki günlük bir dosyayla veritabanı maliyetini düşük tutan gerçek bir örnek."
+      "summary": "Veriyi şekillendiren mantık veritabanına aittir: küme tabanlı hız, kolay hata ayıklama, Git ile dağıtım ve Cloudflare R2'deki günlük bir dosyayla veritabanı maliyetini düşük tutan gerçek bir örnek.",
+      "hashtags": [
+        "#İşMantığı",
+        "#VeriTabanı"
+      ]
     },
     "ai-feature-trap": {
       "title": "Yapay Zekâ Özelliği Tuzağı: Kullanıcı Lisansları Token Faturalarıyla Buluşunca",
-      "summary": "Yapay zekâ eklemenin maliyeti düşürmesi beklenir, ancak onu sabit fiyatlı ürünlerin içinde sunan şirketler her tıklamayla faturalarının büyüdüğünü görüyor. Kim uyum sağladı, kim sağlayamıyor ve bir sonraki sıkışma nasıl fark edilir."
+      "summary": "Yapay zekâ eklemenin maliyeti düşürmesi beklenir, ancak onu sabit fiyatlı ürünlerin içinde sunan şirketler her tıklamayla faturalarının büyüdüğünü görüyor. Kim uyum sağladı, kim sağlayamıyor ve bir sonraki sıkışma nasıl fark edilir.",
+      "hashtags": [
+        "#YapayZeka",
+        "#Fiyatlar"
+      ]
     },
     "digital-nomad-visas-us-citizens-2026": {
       "title": "ABD Vatandaşları İçin Dijital Göçebe Vizeleri (2026)",
-      "summary": "ABD'deki işini veya müşterilerini koruyan Amerikalılar için dijital göçebe vizelerinin nasıl işlediği; İspanya, Portekiz, Tayland, Panama, Estonya, Vietnam ve Singapur'un karşılaştırması."
+      "summary": "ABD'deki işini veya müşterilerini koruyan Amerikalılar için dijital göçebe vizelerinin nasıl işlediği; İspanya, Portekiz, Tayland, Panama, Estonya, Vietnam ve Singapur'un karşılaştırması.",
+      "hashtags": [
+        "#DijitalGöçebe",
+        "#Vize"
+      ]
     },
     "free-cloud-tiers": {
       "title": "Bulutlarda Bedava Avı",
-      "summary": "Üzerine inşa etmeye değer kalıcı ücretsiz katmanlar: ücretsiz SQL veritabanı için Azure, web uygulamaları için Google Cloud Run, sunucusuz yapıştırıcı olarak AWS; ayrıca Oracle ve Cloudflare karşılaştırması."
+      "summary": "Üzerine inşa etmeye değer kalıcı ücretsiz katmanlar: ücretsiz SQL veritabanı için Azure, web uygulamaları için Google Cloud Run, sunucusuz yapıştırıcı olarak AWS; ayrıca Oracle ve Cloudflare karşılaştırması.",
+      "hashtags": [
+        "#Bulut",
+        "#Ücretsiz"
+      ]
     },
     "invisible-wallet-business": {
       "title": "Görünmez Cüzdan İşi: Privy, Stripe ve Gerisinin Sahibi Kim",
-      "summary": "Çoğu insanın kullanacağı kripto cüzdanlar hiç görmediği cüzdanlar olacak. Onları kim yapıyor, şimdi kimin elinde ve Stripe içindeki lider Privy ne kadar hızlı büyüyor."
+      "summary": "Çoğu insanın kullanacağı kripto cüzdanlar hiç görmediği cüzdanlar olacak. Onları kim yapıyor, şimdi kimin elinde ve Stripe içindeki lider Privy ne kadar hızlı büyüyor.",
+      "hashtags": [
+        "#Cüzdan",
+        "#Ödemeler"
+      ]
     },
     "phone-couldnt-buy-coffee": {
       "title": "Telefonumun Bir Kahve Alamadığı Gün",
-      "summary": "Polonya, Türkiye ve Moldova'dan yurt dışında ödeme üzerine saha notları: iyi bir kartın nerede çalışmayı bıraktığı, taksilerin neden çevrimdışı ödemeye ihtiyaç duyduğu ve birinin yapması gereken seyahat uygulaması."
+      "summary": "Polonya, Türkiye ve Moldova'dan yurt dışında ödeme üzerine saha notları: iyi bir kartın nerede çalışmayı bıraktığı, taksilerin neden çevrimdışı ödemeye ihtiyaç duyduğu ve birinin yapması gereken seyahat uygulaması.",
+      "hashtags": [
+        "#Kahve",
+        "#Ödemeler"
+      ]
     },
     "write-code-on-solana": {
       "title": "Solana'da Kod Yazmak İçin Bilmeniz Gereken Her Şey",
-      "summary": "Solana nedir, programları neler yapabilir ve neler yapamaz, bunları geliştirmek için araç seti: Rust, Agave, Anchor, LiteSVM, Surfpool, Trident ve doğrulanmış derlemeler."
+      "summary": "Solana nedir, programları neler yapabilir ve neler yapamaz, bunları geliştirmek için araç seti: Rust, Agave, Anchor, LiteSVM, Surfpool, Trident ve doğrulanmış derlemeler.",
+      "hashtags": [
+        "#Blokzincir",
+        "#Programlama"
+      ]
     },
     "smartest-developer": {
       "title": "En Akıllı Geliştiricinize Ne Yapacağını Söylemeyi Bırakın",
-      "summary": "Akıllı insanları ve yapay zekâyı muhakemeleri için işe alıyor, sonra her kararı onlara dikte ediyoruz. Onun yerine sonucu, kısıtları ve bitti tanımını verin."
+      "summary": "Akıllı insanları ve yapay zekâyı muhakemeleri için işe alıyor, sonra her kararı onlara dikte ediyoruz. Onun yerine sonucu, kısıtları ve bitti tanımını verin.",
+      "hashtags": [
+        "#Geliştiriciler",
+        "#Liderlik"
+      ]
     },
     "ai-price-collapse": {
       "title": "Yapay Zekâ Her Şeyi Ucuzlatacak mı? Kim Kazanır, Kim Kaybeder",
-      "summary": "Yapay zekâ bilgi işinin fiyatını çökertiyor, ancak arazinin, lisansların ya da fiziksel emeğin fiyatını değil. Yatırımcı için soru, tasarrufu kimin cebinde tutacağı."
+      "summary": "Yapay zekâ bilgi işinin fiyatını çökertiyor, ancak arazinin, lisansların ya da fiziksel emeğin fiyatını değil. Yatırımcı için soru, tasarrufu kimin cebinde tutacağı.",
+      "hashtags": [
+        "#YapayZeka",
+        "#Ekonomi"
+      ]
     }
   }
 }

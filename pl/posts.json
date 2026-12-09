@@ -2,55 +2,107 @@
   "posts": {
     "weekend-prototype-goes-live": {
       "title": "Od pomysłu do produkcji za jednym podejściem",
-      "summary": "AI zrobiła więcej, niż tylko przyspieszyła prototypy. Prowadzi programistów przez konfigurację chmury, YAML, certyfikaty i sieci, więc nie ma już osobnego etapu prototypu: sami budują, wdrażają i utrzymują."
+      "summary": "AI zrobiła więcej, niż tylko przyspieszyła prototypy. Prowadzi programistów przez konfigurację chmury, YAML, certyfikaty i sieci, więc nie ma już osobnego etapu prototypu: sami budują, wdrażają i utrzymują.",
+      "hashtags": [
+        "#SztucznaInteligencja",
+        "#Wdrożenie"
+      ]
     },
     "ai-wont-kill-left-navigation-bar": {
       "title": "Dlaczego AI nie zabije lewego paska nawigacji",
-      "summary": "Interfejsy wyłącznie czatowe brzmią nowocześnie, ale menu to mapa serwisu, której potrzebują użytkownicy. Dlaczego AI powinna działać wewnątrz nawigacji, z lekcjami z poleceń głosowych, Notiona i Claude'a."
+      "summary": "Interfejsy wyłącznie czatowe brzmią nowocześnie, ale menu to mapa serwisu, której potrzebują użytkownicy. Dlaczego AI powinna działać wewnątrz nawigacji, z lekcjami z poleceń głosowych, Notiona i Claude'a.",
+      "hashtags": [
+        "#SztucznaInteligencja",
+        "#DoświadczenieUżytkownika"
+      ]
     },
     "small-business-website-with-claude": {
       "title": "Strona internetowa dla małej firmy kosztowała kiedyś tysiące. Dziś kosztuje około 430 dolarów rocznie.",
-      "summary": "Dziś kod pisze sztuczna inteligencja, a chmura hostuje stronę za grosze. Przewodnik krok po kroku dla fotografów, korepetytorów, trenerów i opiekunek dziecięcych w domu: prawdziwa strona za około 430 dolarów rocznie."
+      "summary": "Dziś kod pisze sztuczna inteligencja, a chmura hostuje stronę za grosze. Przewodnik krok po kroku dla fotografów, korepetytorów, trenerów i opiekunek dziecięcych w domu: prawdziwa strona za około 430 dolarów rocznie.",
+      "hashtags": [
+        "#StronaInternetowa",
+        "#MałaFirma"
+      ]
     },
     "can-postgres-replace-sql-server": {
       "title": "Czy Postgres może zastąpić Microsoft SQL Server?",
-      "summary": "Wybór bazy danych dla nowego projektu od zera: gdzie wygrywa Postgres, a gdzie SQL Server, dlaczego CI/CD waży więcej niż funkcje i ile naprawdę kosztuje baza 20 GB w Azure."
+      "summary": "Wybór bazy danych dla nowego projektu od zera: gdzie wygrywa Postgres, a gdzie SQL Server, dlaczego CI/CD waży więcej niż funkcje i ile naprawdę kosztuje baza 20 GB w Azure.",
+      "hashtags": [
+        "#BazaDanych",
+        "#Koszty"
+      ]
     },
     "business-logic-in-stored-procedures": {
       "title": "Co AI sądzi o logice biznesowej w procedurach składowanych SQL",
-      "summary": "Logika kształtująca dane należy do bazy danych: szybkość operacji zbiorczych, proste debugowanie, wdrażanie przez Git i prawdziwy przykład, w którym codzienny plik w Cloudflare R2 utrzymuje niskie koszty bazy danych."
+      "summary": "Logika kształtująca dane należy do bazy danych: szybkość operacji zbiorczych, proste debugowanie, wdrażanie przez Git i prawdziwy przykład, w którym codzienny plik w Cloudflare R2 utrzymuje niskie koszty bazy danych.",
+      "hashtags": [
+        "#LogikaBiznesowa",
+        "#BazaDanych"
+      ]
     },
     "ai-feature-trap": {
       "title": "Pułapka funkcji AI: gdy licencje na użytkownika spotykają rachunki za tokeny",
-      "summary": "Dodanie AI ma obniżać koszty, ale firmy, które wbudowują je w produkty o stałej cenie, widzą rachunki rosnące z każdym kliknięciem. Kto się dostosował, kto nie może i jak rozpoznać kolejne ściśnięcie."
+      "summary": "Dodanie AI ma obniżać koszty, ale firmy, które wbudowują je w produkty o stałej cenie, widzą rachunki rosnące z każdym kliknięciem. Kto się dostosował, kto nie może i jak rozpoznać kolejne ściśnięcie.",
+      "hashtags": [
+        "#SztucznaInteligencja",
+        "#Ceny"
+      ]
     },
     "digital-nomad-visas-us-citizens-2026": {
       "title": "Wizy dla cyfrowych nomadów dla obywateli USA (2026)",
-      "summary": "Jak działają wizy dla cyfrowych nomadów dla Amerykanów, którzy zachowują pracę lub klientów w USA, oraz jak wypadają Hiszpania, Portugalia, Tajlandia, Panama, Estonia, Wietnam i Singapur."
+      "summary": "Jak działają wizy dla cyfrowych nomadów dla Amerykanów, którzy zachowują pracę lub klientów w USA, oraz jak wypadają Hiszpania, Portugalia, Tajlandia, Panama, Estonia, Wietnam i Singapur.",
+      "hashtags": [
+        "#CyfrowiNomadzi",
+        "#Wiza"
+      ]
     },
     "free-cloud-tiers": {
       "title": "Polowanie na darmowe chmury",
-      "summary": "Stałe darmowe plany, na których warto budować: Azure dla darmowej bazy SQL, Google Cloud Run dla aplikacji webowych, AWS jako serverless'owe spoiwo, a do tego porównanie z Oracle i Cloudflare."
+      "summary": "Stałe darmowe plany, na których warto budować: Azure dla darmowej bazy SQL, Google Cloud Run dla aplikacji webowych, AWS jako serverless'owe spoiwo, a do tego porównanie z Oracle i Cloudflare.",
+      "hashtags": [
+        "#Chmura",
+        "#Darmowe"
+      ]
     },
     "invisible-wallet-business": {
       "title": "Biznes niewidzialnych portfeli: Privy, Stripe i kto jest właścicielem reszty",
-      "summary": "Portfele kryptowalutowe, z których skorzysta większość ludzi, to takie, których nigdy nie zobaczą. Kto je buduje, kto jest teraz ich właścicielem i jak szybko rośnie Privy, lider w ramach Stripe."
+      "summary": "Portfele kryptowalutowe, z których skorzysta większość ludzi, to takie, których nigdy nie zobaczą. Kto je buduje, kto jest teraz ich właścicielem i jak szybko rośnie Privy, lider w ramach Stripe.",
+      "hashtags": [
+        "#Portfel",
+        "#Płatności"
+      ]
     },
     "phone-couldnt-buy-coffee": {
       "title": "Dzień, w którym telefon nie kupił mi kawy",
-      "summary": "Notatki z terenu o płaceniu za granicą z Polski, Turcji i Mołdawii: gdzie dobra karta przestaje działać, dlaczego taksówki potrzebują płatności offline i jaką aplikację podróżniczą ktoś powinien zbudować."
+      "summary": "Notatki z terenu o płaceniu za granicą z Polski, Turcji i Mołdawii: gdzie dobra karta przestaje działać, dlaczego taksówki potrzebują płatności offline i jaką aplikację podróżniczą ktoś powinien zbudować.",
+      "hashtags": [
+        "#Kawa",
+        "#Płatności"
+      ]
     },
     "write-code-on-solana": {
       "title": "Wszystko, czego potrzebujesz, by pisać kod na Solanie",
-      "summary": "Czym jest Solana, co programy na niej mogą, a czego nie, oraz zestaw narzędzi do ich budowy: Rust, Agave, Anchor, LiteSVM, Surfpool, Trident i weryfikowane buildy."
+      "summary": "Czym jest Solana, co programy na niej mogą, a czego nie, oraz zestaw narzędzi do ich budowy: Rust, Agave, Anchor, LiteSVM, Surfpool, Trident i weryfikowane buildy.",
+      "hashtags": [
+        "#Blockchain",
+        "#Programowanie"
+      ]
     },
     "smartest-developer": {
       "title": "Przestań mówić swojemu najmądrzejszemu programiście, co ma robić",
-      "summary": "Zatrudniamy mądrych ludzi i AI dla ich osądu, a potem dyktujemy każdą decyzję. Daj im zamiast tego cel, ograniczenia i definicję ukończenia."
+      "summary": "Zatrudniamy mądrych ludzi i AI dla ich osądu, a potem dyktujemy każdą decyzję. Daj im zamiast tego cel, ograniczenia i definicję ukończenia.",
+      "hashtags": [
+        "#Programiści",
+        "#Przywództwo"
+      ]
     },
     "ai-price-collapse": {
       "title": "Czy AI sprawi, że wszystko stanie się tańsze? Kto wygra, kto przegra",
-      "summary": "AI zbija cenę pracy umysłowej, ale nie ziemi, licencji ani pracy fizycznej. Dla inwestora pytanie brzmi: kto zachowa oszczędności."
+      "summary": "AI zbija cenę pracy umysłowej, ale nie ziemi, licencji ani pracy fizycznej. Dla inwestora pytanie brzmi: kto zachowa oszczędności.",
+      "hashtags": [
+        "#SztucznaInteligencja",
+        "#Gospodarka"
+      ]
     }
   }
 }

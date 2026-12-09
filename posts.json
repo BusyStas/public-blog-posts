@@ -8,7 +8,14 @@
       "isCrypto": false,
       "isAi": true,
       "isTrading": false,
-      "IsAboutStartingLLC": false
+      "IsAboutStartingLLC": false,
+      "hashtags": [
+        "#AI",
+        "#SoftwareDevelopment",
+        "#DevOps",
+        "#CloudComputing",
+        "#Productivity"
+      ]
     },
     {
       "code": "ai-wont-kill-left-navigation-bar",
@@ -18,7 +25,14 @@
       "isCrypto": false,
       "isAi": true,
       "isTrading": false,
-      "IsAboutStartingLLC": false
+      "IsAboutStartingLLC": false,
+      "hashtags": [
+        "#AI",
+        "#UX",
+        "#UIDesign",
+        "#ProductDesign",
+        "#Navigation"
+      ]
     },
     {
       "code": "small-business-website-with-claude",
@@ -28,7 +42,14 @@
       "isCrypto": false,
       "isAi": true,
       "isTrading": false,
-      "IsAboutStartingLLC": false
+      "IsAboutStartingLLC": false,
+      "hashtags": [
+        "#SmallBusiness",
+        "#WebDesign",
+        "#AI",
+        "#Claude",
+        "#Entrepreneurship"
+      ]
     },
     {
       "code": "can-postgres-replace-sql-server",
@@ -38,7 +59,14 @@
       "isCrypto": false,
       "isAi": false,
       "isTrading": false,
-      "IsAboutStartingLLC": false
+      "IsAboutStartingLLC": false,
+      "hashtags": [
+        "#Postgres",
+        "#SQLServer",
+        "#Databases",
+        "#OpenSource",
+        "#Licensing"
+      ]
     },
     {
       "code": "business-logic-in-stored-procedures",
@@ -48,7 +76,14 @@
       "isCrypto": false,
       "isAi": true,
       "isTrading": false,
-      "IsAboutStartingLLC": false
+      "IsAboutStartingLLC": false,
+      "hashtags": [
+        "#SQL",
+        "#StoredProcedures",
+        "#BusinessLogic",
+        "#SoftwareArchitecture",
+        "#AI"
+      ]
     },
     {
       "code": "ai-feature-trap",
@@ -58,7 +93,14 @@
       "isCrypto": false,
       "isAi": true,
       "isTrading": true,
-      "IsAboutStartingLLC": false
+      "IsAboutStartingLLC": false,
+      "hashtags": [
+        "#AI",
+        "#SaaS",
+        "#Pricing",
+        "#LLM",
+        "#ProductStrategy"
+      ]
     },
     {
       "code": "digital-nomad-visas-us-citizens-2026",
@@ -68,7 +110,14 @@
       "isCrypto": false,
       "isAi": false,
       "isTrading": false,
-      "IsAboutStartingLLC": false
+      "IsAboutStartingLLC": false,
+      "hashtags": [
+        "#DigitalNomad",
+        "#Visa",
+        "#RemoteWork",
+        "#Travel",
+        "#Expat"
+      ]
     },
     {
       "code": "free-cloud-tiers",
@@ -78,7 +127,14 @@
       "isCrypto": false,
       "isAi": false,
       "isTrading": false,
-      "IsAboutStartingLLC": false
+      "IsAboutStartingLLC": false,
+      "hashtags": [
+        "#FreeTier",
+        "#CloudComputing",
+        "#GCP",
+        "#Cloudflare",
+        "#Startups"
+      ]
     },
     {
       "code": "invisible-wallet-business",
@@ -88,7 +144,14 @@
       "isCrypto": true,
       "isAi": false,
       "isTrading": true,
-      "IsAboutStartingLLC": false
+      "IsAboutStartingLLC": false,
+      "hashtags": [
+        "#Crypto",
+        "#Wallets",
+        "#Stripe",
+        "#Fintech",
+        "#Web3"
+      ]
     },
     {
       "code": "phone-couldnt-buy-coffee",
@@ -98,7 +161,14 @@
       "isCrypto": false,
       "isAi": false,
       "isTrading": false,
-      "IsAboutStartingLLC": false
+      "IsAboutStartingLLC": false,
+      "hashtags": [
+        "#Payments",
+        "#ApplePay",
+        "#Fintech",
+        "#Crypto",
+        "#Stablecoins"
+      ]
     },
     {
       "code": "write-code-on-solana",
@@ -108,7 +178,14 @@
       "isCrypto": true,
       "isAi": false,
       "isTrading": false,
-      "IsAboutStartingLLC": false
+      "IsAboutStartingLLC": false,
+      "hashtags": [
+        "#Solana",
+        "#Blockchain",
+        "#Rust",
+        "#Web3",
+        "#SmartContracts"
+      ]
     },
     {
       "code": "smartest-developer",
@@ -118,7 +195,14 @@
       "isCrypto": false,
       "isAi": true,
       "isTrading": false,
-      "IsAboutStartingLLC": false
+      "IsAboutStartingLLC": false,
+      "hashtags": [
+        "#Leadership",
+        "#Engineering",
+        "#Management",
+        "#Developers",
+        "#TeamCulture"
+      ]
     },
     {
       "code": "ai-price-collapse",
@@ -128,7 +212,14 @@
       "isCrypto": false,
       "isAi": true,
       "isTrading": true,
-      "IsAboutStartingLLC": false
+      "IsAboutStartingLLC": false,
+      "hashtags": [
+        "#AI",
+        "#Economics",
+        "#LLM",
+        "#Automation",
+        "#FutureOfWork"
+      ]
     }
   ]
 }

@@ -2,55 +2,107 @@
   "posts": {
     "weekend-prototype-goes-live": {
       "title": "Da ideia à produção, de uma vez só",
-      "summary": "A IA fez mais do que acelerar protótipos. Ela conduz os desenvolvedores pela configuração de nuvem, YAML, certificados e redes, então não há mais uma fase de protótipo separada: eles constroem, publicam e operam por conta própria."
+      "summary": "A IA fez mais do que acelerar protótipos. Ela conduz os desenvolvedores pela configuração de nuvem, YAML, certificados e redes, então não há mais uma fase de protótipo separada: eles constroem, publicam e operam por conta própria.",
+      "hashtags": [
+        "#IA",
+        "#Produção"
+      ]
     },
     "ai-wont-kill-left-navigation-bar": {
       "title": "Por que a IA não vai matar a barra de navegação à esquerda",
-      "summary": "Interfaces só de chat parecem modernas, mas o menu é o mapa do site de que os usuários precisam. Por que a IA deve trabalhar dentro da navegação, com lições dos comandos de voz, do Notion e do Claude."
+      "summary": "Interfaces só de chat parecem modernas, mas o menu é o mapa do site de que os usuários precisam. Por que a IA deve trabalhar dentro da navegação, com lições dos comandos de voz, do Notion e do Claude.",
+      "hashtags": [
+        "#IA",
+        "#ExperiênciaDoUsuário"
+      ]
     },
     "small-business-website-with-claude": {
       "title": "Um site para a sua pequena empresa custava milhares de dólares. Agora custa cerca de 430 dólares por ano.",
-      "summary": "Agora uma IA escreve o código e a nuvem hospeda o site por muito pouco. Guia passo a passo para fotógrafos, professores particulares, treinadores e creches domésticas: um site de verdade por cerca de 430 dólares por ano."
+      "summary": "Agora uma IA escreve o código e a nuvem hospeda o site por muito pouco. Guia passo a passo para fotógrafos, professores particulares, treinadores e creches domésticas: um site de verdade por cerca de 430 dólares por ano.",
+      "hashtags": [
+        "#Site",
+        "#PequenaEmpresa"
+      ]
     },
     "can-postgres-replace-sql-server": {
       "title": "O Postgres pode substituir o Microsoft SQL Server?",
-      "summary": "Como escolher um banco de dados para um projeto novo, do zero: onde o Postgres e o SQL Server ganham, por que o CI/CD pesa mais que os recursos e quanto custa de verdade um banco de 20 GB no Azure."
+      "summary": "Como escolher um banco de dados para um projeto novo, do zero: onde o Postgres e o SQL Server ganham, por que o CI/CD pesa mais que os recursos e quanto custa de verdade um banco de 20 GB no Azure.",
+      "hashtags": [
+        "#BancoDeDados",
+        "#Custos"
+      ]
     },
     "business-logic-in-stored-procedures": {
       "title": "O que a IA pensa sobre lógica de negócio em procedimentos armazenados SQL",
-      "summary": "A lógica que molda os dados pertence ao banco de dados: velocidade baseada em conjuntos, depuração simples, implantação com Git e um exemplo real que mantém o custo do banco baixo com um arquivo diário no Cloudflare R2."
+      "summary": "A lógica que molda os dados pertence ao banco de dados: velocidade baseada em conjuntos, depuração simples, implantação com Git e um exemplo real que mantém o custo do banco baixo com um arquivo diário no Cloudflare R2.",
+      "hashtags": [
+        "#LógicaDeNegócio",
+        "#BancoDeDados"
+      ]
     },
     "ai-feature-trap": {
       "title": "A armadilha dos recursos de IA: quando licenças por utilizador encontram contas de tokens",
-      "summary": "Adicionar IA deveria reduzir custos, mas as empresas que a incluem em produtos de preço fixo veem a fatura crescer a cada clique. Quem se ajustou, quem não consegue e como detetar o próximo aperto."
+      "summary": "Adicionar IA deveria reduzir custos, mas as empresas que a incluem em produtos de preço fixo veem a fatura crescer a cada clique. Quem se ajustou, quem não consegue e como detetar o próximo aperto.",
+      "hashtags": [
+        "#IA",
+        "#Preços"
+      ]
     },
     "digital-nomad-visas-us-citizens-2026": {
       "title": "Vistos de nómada digital para cidadãos dos EUA (2026)",
-      "summary": "Como funcionam os vistos de nómada digital para americanos que mantêm um emprego ou clientes nos EUA, e como se comparam Espanha, Portugal, Tailândia, Panamá, Estónia, Vietname e Singapura."
+      "summary": "Como funcionam os vistos de nómada digital para americanos que mantêm um emprego ou clientes nos EUA, e como se comparam Espanha, Portugal, Tailândia, Panamá, Estónia, Vietname e Singapura.",
+      "hashtags": [
+        "#NômadeDigital",
+        "#Visto"
+      ]
     },
     "free-cloud-tiers": {
       "title": "À caça de grátis nas nuvens",
-      "summary": "Os planos gratuitos permanentes em que vale a pena construir: Azure para uma base de dados SQL grátis, Google Cloud Run para aplicações web, AWS como cola serverless, além de uma comparação com Oracle e Cloudflare."
+      "summary": "Os planos gratuitos permanentes em que vale a pena construir: Azure para uma base de dados SQL grátis, Google Cloud Run para aplicações web, AWS como cola serverless, além de uma comparação com Oracle e Cloudflare.",
+      "hashtags": [
+        "#Nuvem",
+        "#Grátis"
+      ]
     },
     "invisible-wallet-business": {
       "title": "O negócio das carteiras invisíveis: Privy, Stripe e quem é dono do resto",
-      "summary": "As carteiras cripto que a maioria das pessoas vai usar são as que nunca vê. Quem as constrói, quem agora é dono delas e quão depressa cresce a Privy, a líder dentro da Stripe."
+      "summary": "As carteiras cripto que a maioria das pessoas vai usar são as que nunca vê. Quem as constrói, quem agora é dono delas e quão depressa cresce a Privy, a líder dentro da Stripe.",
+      "hashtags": [
+        "#Carteira",
+        "#Pagamentos"
+      ]
     },
     "phone-couldnt-buy-coffee": {
       "title": "O dia em que o meu telemóvel não conseguiu comprar um café",
-      "summary": "Notas de campo sobre pagar no estrangeiro a partir da Polónia, Turquia e Moldávia: onde um bom cartão deixa de funcionar, por que os táxis precisam de pagamentos offline e a aplicação de viagens que alguém devia criar."
+      "summary": "Notas de campo sobre pagar no estrangeiro a partir da Polónia, Turquia e Moldávia: onde um bom cartão deixa de funcionar, por que os táxis precisam de pagamentos offline e a aplicação de viagens que alguém devia criar.",
+      "hashtags": [
+        "#Café",
+        "#Pagamentos"
+      ]
     },
     "write-code-on-solana": {
       "title": "Tudo o que precisa para programar em Solana",
-      "summary": "O que é a Solana, o que os seus programas podem e não podem fazer, e as ferramentas para os construir: Rust, Agave, Anchor, LiteSVM, Surfpool, Trident e builds verificados."
+      "summary": "O que é a Solana, o que os seus programas podem e não podem fazer, e as ferramentas para os construir: Rust, Agave, Anchor, LiteSVM, Surfpool, Trident e builds verificados.",
+      "hashtags": [
+        "#Blockchain",
+        "#Programação"
+      ]
     },
     "smartest-developer": {
       "title": "Pare de dizer ao seu programador mais inteligente o que fazer",
-      "summary": "Contratamos pessoas inteligentes e IA pelo seu discernimento e depois ditamos cada decisão. Dê-lhes antes o resultado, as restrições e a definição de concluído."
+      "summary": "Contratamos pessoas inteligentes e IA pelo seu discernimento e depois ditamos cada decisão. Dê-lhes antes o resultado, as restrições e a definição de concluído.",
+      "hashtags": [
+        "#Desenvolvedores",
+        "#Liderança"
+      ]
     },
     "ai-price-collapse": {
       "title": "A IA vai tornar tudo mais barato? Quem ganha, quem perde",
-      "summary": "A IA está a derrubar o preço do trabalho intelectual, mas não o da terra, das licenças ou do trabalho físico. A questão para o investidor é quem fica com a poupança."
+      "summary": "A IA está a derrubar o preço do trabalho intelectual, mas não o da terra, das licenças ou do trabalho físico. A questão para o investidor é quem fica com a poupança.",
+      "hashtags": [
+        "#IA",
+        "#Economia"
+      ]
     }
   }
 }

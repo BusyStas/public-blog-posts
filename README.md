@@ -42,7 +42,8 @@ Keep everything in it fit for the public: no drafts with private notes, no perso
 Every post needs both of these, in the same commit:
 1. The file `<code>.html` here (lowercase letters, digits and dashes only).
 2. Its entry in `posts.json` with the title, summary, **`publishedOn` date (YYYY-MM-DD)** and the four
-   boolean flags (including `IsAboutStartingLLC`). A post without a date is rejected by the job, so it is never published.
+   boolean flags (including `IsAboutStartingLLC`), and **`hashtags`**: exactly 5 English hashtags, each starting with `#`, no spaces
+   (`["#AI", "#Postgres", ...]`). A post without a date is rejected by the job, so it is never published.
 3. Push to `main`. The next nightly run publishes it, or run the job by hand.
-4. Its translations (see Languages): title and summary in each `<lang>/posts.json`, and the body as
+4. Its translations (see Languages): title, summary and **2 local hashtags** (`hashtags`, in that language, each starting with `#`) in each `<lang>/posts.json`, and the body as
    `<lang>/<code>.html` for each of the 12 languages, in the same commit.

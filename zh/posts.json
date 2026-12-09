@@ -2,55 +2,107 @@
   "posts": {
     "weekend-prototype-goes-live": {
       "title": "从想法到生产，一步到位",
-      "summary": "AI 不只是加快了原型制作。它带着开发者完成云配置、YAML、证书和网络设置，因此不再有单独的原型阶段：开发者自己构建、发布并运维。"
+      "summary": "AI 不只是加快了原型制作。它带着开发者完成云配置、YAML、证书和网络设置，因此不再有单独的原型阶段：开发者自己构建、发布并运维。",
+      "hashtags": [
+        "#人工智能",
+        "#上线"
+      ]
     },
     "ai-wont-kill-left-navigation-bar": {
       "title": "为什么 AI 不会杀死左侧导航栏",
-      "summary": "纯聊天界面听起来很现代,但菜单是用户需要的站点地图。为什么 AI 应该在导航之内工作,以及来自语音命令、Notion 和 Claude 的经验。"
+      "summary": "纯聊天界面听起来很现代,但菜单是用户需要的站点地图。为什么 AI 应该在导航之内工作,以及来自语音命令、Notion 和 Claude 的经验。",
+      "hashtags": [
+        "#人工智能",
+        "#用户体验"
+      ]
     },
     "small-business-website-with-claude": {
       "title": "小企业建网站过去要花上几千美元，现在每年只需约430美元。",
-      "summary": "如今由AI写代码，云服务托管网站只需很少的费用。写给摄影师、家教、教练和家庭托儿所的分步指南：一个真正的网站，每年约430美元。"
+      "summary": "如今由AI写代码，云服务托管网站只需很少的费用。写给摄影师、家教、教练和家庭托儿所的分步指南：一个真正的网站，每年约430美元。",
+      "hashtags": [
+        "#网站",
+        "#小企业"
+      ]
     },
     "can-postgres-replace-sql-server": {
       "title": "Postgres 能取代 Microsoft SQL Server 吗？",
-      "summary": "为全新项目从零选择数据库：Postgres 与 SQL Server 各自的优势，为什么 CI/CD 比功能更关键，以及 20 GB 数据库在 Azure 上的真实成本。"
+      "summary": "为全新项目从零选择数据库：Postgres 与 SQL Server 各自的优势，为什么 CI/CD 比功能更关键，以及 20 GB 数据库在 Azure 上的真实成本。",
+      "hashtags": [
+        "#数据库",
+        "#成本"
+      ]
     },
     "business-logic-in-stored-procedures": {
       "title": "AI 如何看待 SQL 存储过程中的业务逻辑",
-      "summary": "塑造数据的逻辑应当放在数据库中:基于集合的速度、便于调试、通过 Git 部署,以及一个借助 Cloudflare R2 中每日文件来压低数据库成本的真实案例。"
+      "summary": "塑造数据的逻辑应当放在数据库中:基于集合的速度、便于调试、通过 Git 部署,以及一个借助 Cloudflare R2 中每日文件来压低数据库成本的真实案例。",
+      "hashtags": [
+        "#业务逻辑",
+        "#数据库"
+      ]
     },
     "ai-feature-trap": {
       "title": "AI 功能陷阱：当按席位授权遇上按 Token 计费",
-      "summary": "加入 AI 本应降低成本，但把它塞进固定定价产品的公司，却发现账单随每一次点击而增长。谁已经调整、谁无法调整，以及如何识别下一轮挤压。"
+      "summary": "加入 AI 本应降低成本，但把它塞进固定定价产品的公司，却发现账单随每一次点击而增长。谁已经调整、谁无法调整，以及如何识别下一轮挤压。",
+      "hashtags": [
+        "#人工智能",
+        "#价格"
+      ]
     },
     "digital-nomad-visas-us-citizens-2026": {
       "title": "美国公民数字游民签证指南（2026）",
-      "summary": "保留美国工作或美国客户的美国人如何使用数字游民签证，以及西班牙、葡萄牙、泰国、巴拿马、爱沙尼亚、越南和新加坡的比较。"
+      "summary": "保留美国工作或美国客户的美国人如何使用数字游民签证，以及西班牙、葡萄牙、泰国、巴拿马、爱沙尼亚、越南和新加坡的比较。",
+      "hashtags": [
+        "#数字游民",
+        "#签证"
+      ]
     },
     "free-cloud-tiers": {
       "title": "在云上薅免费羊毛",
-      "summary": "值得在其上构建的永久免费套餐：用 Azure 获得免费 SQL 数据库，用 Google Cloud Run 运行网页应用，用 AWS 做无服务器粘合，并对比 Oracle 和 Cloudflare。"
+      "summary": "值得在其上构建的永久免费套餐：用 Azure 获得免费 SQL 数据库，用 Google Cloud Run 运行网页应用，用 AWS 做无服务器粘合，并对比 Oracle 和 Cloudflare。",
+      "hashtags": [
+        "#云计算",
+        "#免费"
+      ]
     },
     "invisible-wallet-business": {
       "title": "隐形钱包生意：Privy、Stripe 以及其余部分归谁所有",
-      "summary": "大多数人将使用的加密钱包，是他们从未见过的钱包。谁在构建它们，现在归谁所有，以及 Stripe 旗下的领先者 Privy 增长有多快。"
+      "summary": "大多数人将使用的加密钱包，是他们从未见过的钱包。谁在构建它们，现在归谁所有，以及 Stripe 旗下的领先者 Privy 增长有多快。",
+      "hashtags": [
+        "#钱包",
+        "#支付"
+      ]
     },
     "phone-couldnt-buy-coffee": {
       "title": "手机买不了咖啡的那一天",
-      "summary": "在波兰、土耳其和摩尔多瓦海外支付的实地笔记：好卡在哪里失灵，出租车为何需要离线支付，以及有人该做的那款旅行应用。"
+      "summary": "在波兰、土耳其和摩尔多瓦海外支付的实地笔记：好卡在哪里失灵，出租车为何需要离线支付，以及有人该做的那款旅行应用。",
+      "hashtags": [
+        "#咖啡",
+        "#支付"
+      ]
     },
     "write-code-on-solana": {
       "title": "在 Solana 上编写代码所需的一切",
-      "summary": "Solana 是什么，其程序能做什么、不能做什么，以及构建它们的工具链：Rust、Agave、Anchor、LiteSVM、Surfpool、Trident 和可验证构建。"
+      "summary": "Solana 是什么，其程序能做什么、不能做什么，以及构建它们的工具链：Rust、Agave、Anchor、LiteSVM、Surfpool、Trident 和可验证构建。",
+      "hashtags": [
+        "#区块链",
+        "#编程"
+      ]
     },
     "smartest-developer": {
       "title": "别再告诉你最聪明的开发者该做什么",
-      "summary": "我们因为聪明人和 AI 的判断力而雇用他们，却又替他们决定每一件事。不如给他们目标、约束和完成的定义。"
+      "summary": "我们因为聪明人和 AI 的判断力而雇用他们，却又替他们决定每一件事。不如给他们目标、约束和完成的定义。",
+      "hashtags": [
+        "#开发者",
+        "#领导力"
+      ]
     },
     "ai-price-collapse": {
       "title": "AI 会让一切变便宜吗？谁赢，谁输",
-      "summary": "AI 正在压低脑力工作的价格，但压不低土地、许可证或体力劳动的价格。对投资者而言，问题是谁能留住这些节省下来的钱。"
+      "summary": "AI 正在压低脑力工作的价格，但压不低土地、许可证或体力劳动的价格。对投资者而言，问题是谁能留住这些节省下来的钱。",
+      "hashtags": [
+        "#人工智能",
+        "#经济"
+      ]
     }
   }
 }
