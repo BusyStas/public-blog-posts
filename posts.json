@@ -2,8 +2,8 @@
   "posts": [
     {
       "code": "weekend-prototype-goes-live",
-      "title": "The Weekend Prototype Can Go Live Now",
-      "summary": "People complain that AI prototypes get dumped on someone else to support. But AI also handles cloud config, YAML, certificates and networking, so developers can ship and run what they build themselves.",
+      "title": "From Idea to Production, in One Go",
+      "summary": "AI did more than speed up prototypes. It walks developers through cloud config, YAML, certificates and networking, so there is no separate prototype stage: they build, ship and run it themselves.",
       "publishedOn": "2026-12-01",
       "isCrypto": false,
       "isAi": true,
