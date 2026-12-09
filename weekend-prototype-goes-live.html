@@ -47,6 +47,26 @@
 
 <p>AI removed most of that road. A developer can now take what they built and run it in production themselves, on infrastructure they configured and understand, without asking anyone to make it runnable for them.</p>
 
+<h2>Security moves to the first line of code</h2>
+
+<p>The fair worry about skipping the prototype stage is security. Who checks the work, if nobody else takes it over?</p>
+
+<p>In the past, the answer was human review, and it came late. A developer wrote the code, a colleague skimmed the pull request, and the security team looked at the whole thing weeks later, right before release. Reviews were sampled and rushed. They depended on what the reviewer happened to know that day. Configuration files, firewall rules and cloud permissions were rarely reviewed at all, because the people writing code didn't own them and the people owning them didn't read code. Problems found at the end were expensive to fix, so many were accepted as "known risks" and shipped anyway.</p>
+
+<p>AI changes the timing and the coverage. It looks at every change as it is being written, not weeks later. It doesn't get tired at the end of the day and it doesn't skip the boring files. It flags the classic mistakes immediately:</p>
+<ul>
+  <li>SQL built by gluing strings together instead of parameters</li>
+  <li>passwords and API keys pasted into code or config</li>
+  <li>endpoints that forgot to check who is calling</li>
+  <li>storage buckets, databases or ports open to the whole internet</li>
+  <li>cloud permissions far broader than the service needs</li>
+  <li>libraries with known vulnerabilities</li>
+</ul>
+
+<p>And because the same AI is helping with the YAML, the DNS and the firewall, it reviews those too. The infrastructure that used to fall between teams now gets the same attention as the code.</p>
+
+<p>So security is no longer a gate at the end of the project. It is built in from the first line, which is exactly what makes it reasonable to go from idea to production in one go.</p>
+
 <h2>The real risk is different</h2>
 
 <p>None of this means production is easy or that discipline doesn't matter. Security, cost control, backups and monitoring still need real thought, and an AI that helps you configure them can also help you configure them badly if you don't ask the right questions.</p>
