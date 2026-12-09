@@ -2,7 +2,7 @@
 
 <p>There is a story going around engineering circles, usually told with a sigh. Someone uses AI to build a working prototype over a weekend. On Monday they walk into the CTO's office and ask to put it into production. And then somebody else gets stuck productionalizing it, hardening it and supporting it for the next several years.</p>
 
-<p>The story is meant as a warning about AI by AI haters. I think it gets AI wrong, in two ways.</p>
+<p>The story is meant as a warning about AI by AI haters. I think it gets AI wrong, in three ways.</p>
 
 <h2>First: there is no "somebody else"</h2>
 
@@ -46,6 +46,14 @@
 <p>That is why so many good prototypes died on a laptop. Not because the code was bad, but because the road to production ran through other people's queues.</p>
 
 <p>AI removed most of that road. A developer can now take what they built and run it in production themselves, on infrastructure they configured and understand, without asking anyone to make it runnable for them.</p>
+
+<h2>Third: the code is better from the very beginning</h2>
+
+<p>AI haters picture AI output as a quick hack that someone will have to rewrite later. They ignore, or simply forget, what AI actually brings: much better code from the very first version.</p>
+
+<p>Before writing anything, AI already thinks about the shape of the solution. It chooses appropriate patterns for the job: proper layering, parameterized data access, sensible error handling, configuration kept out of the code. It thinks about security and privacy before anything is built: what data is collected, who can see it, where secrets live, what should be encrypted, what should not be stored at all. In the old world, these questions often came up only after the first version was already running, when changing the answer was expensive.</p>
+
+<p>That is why the old prototype stage made sense and no longer does. A prototype was a throwaway draft because a first version was expected to be rough. When the first version starts with the right patterns and the right safeguards, there is nothing to throw away.</p>
 
 <h2>Security moves to the first line of code</h2>
 
