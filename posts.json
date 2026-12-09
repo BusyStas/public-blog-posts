@@ -1,6 +1,16 @@
 {
   "posts": [
     {
+      "code": "weekend-prototype-goes-live",
+      "title": "The Weekend Prototype Can Go Live Now",
+      "summary": "People complain that AI prototypes get dumped on someone else to support. But AI also handles cloud config, YAML, certificates and networking, so developers can ship and run what they build themselves.",
+      "publishedOn": "2026-12-01",
+      "isCrypto": false,
+      "isAi": true,
+      "isTrading": false,
+      "IsAboutStartingLLC": false
+    },
+    {
       "code": "ai-wont-kill-left-navigation-bar",
       "title": "Why AI Won't Kill the Left Navigation Bar",
       "summary": "Chat-only interfaces sound modern, but a menu is the site map users need. Why AI should work inside the navigation, with lessons from voice commands, Notion and Claude.",

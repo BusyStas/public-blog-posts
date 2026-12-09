@@ -1,0 +1,56 @@
+<h2>The complaint I keep hearing</h2>
+
+<p>There is a story going around engineering circles, usually told with a sigh. Someone uses AI to build a working prototype over a weekend. On Monday they walk into the CTO's office and ask to put it into production. And then somebody else gets stuck productionalizing it, hardening it and supporting it for the next several years.</p>
+
+<p>The story is meant as a warning about AI by AI haters. I think it gets AI wrong, in two ways.</p>
+
+<h2>First: there is no "somebody else"</h2>
+
+<p>The story assumes a split that AI is quietly erasing. In the past, that split made sense. Developers wrote the code, and it was simply impractical for them to also handle the infrastructure: servers, networks, deployments, certificates. That work belonged to different people, often to several separate teams.</p>
+
+<p>AI changes this. It can assist coders and walk them through the whole infrastructure setup, so going live is something the coders can now do themselves. The ones getting the most out of it are not throwing prototypes over a wall. They build the software, ship it, and run it themselves.</p>
+
+<p>And what they build is the real change. Developers can now produce pieces of software they simply could not have built before. Not because they were lazy, but for very practical reasons:</p>
+<ul>
+  <li><strong>Skills.</strong> A backend developer who never touched mobile can now ship a mobile app. A C# person can write a Godot game or a Solana program.</li>
+  <li><strong>Assets.</strong> Design, copy, icons, translations into a dozen languages: things that used to need a designer, a writer and a translation budget.</li>
+  <li><strong>Technology.</strong> Languages, frameworks and platforms that were out of reach because learning them took months, not hours.</li>
+  <li><strong>Features.</strong> Sign-in with Google or Apple, online payments, rich online editors, search, email notifications: features that used to be whole projects on their own, now added to a site in an afternoon.</li>
+</ul>
+
+<p>So the question is not "who will support this?" The person who built it is often the one best positioned to support it, because AI helps them do that too.</p>
+
+<h2>Second: AI is not only about writing code</h2>
+
+<p>The complaint quietly assumes AI's contribution ends when the code compiles. That misses the part that, honestly, surprised me most.</p>
+
+<p>Writing code was never the only wall between a developer and a live product. The bigger wall was everything around the code:</p>
+<ul>
+  <li>configuring cloud services and their permissions</li>
+  <li>writing YAML for build pipelines and deployments</li>
+  <li>DNS, domains, TLS certificates</li>
+  <li>connection strings, secrets, firewalls, network rules</li>
+  <li>containers, scheduled jobs, storage buckets, monitoring</li>
+</ul>
+
+<p>Most developers know very little about these things, and that was never a personal failing. In a typical company, all of it belonged to other teams: infrastructure, networking, security, DevOps, DBAs. A developer's job was to write the code and then file tickets.</p>
+
+<p>AI changed that. It walks a developer through the Dockerfile, the deployment command, the DNS record, the certificate, the firewall rule. It explains why each step is needed. When something fails, it reads the error and suggests the fix. The developer is no longer a passenger in their own deployment.</p>
+
+<h2>A prototype was always possible. Going live was not.</h2>
+
+<p>This is the distinction the weekend story skips.</p>
+
+<p>Developers could always build a working prototype. Talented people have been hacking things together over weekends for as long as there have been weekends. What they could not do on their own was go live. Going live required a chain of other people: someone to provision a server, someone to open a port, someone to issue a certificate, someone to approve a deployment. Each link was a ticket, a meeting, a wait.</p>
+
+<p>That is why so many good prototypes died on a laptop. Not because the code was bad, but because the road to production ran through other people's queues.</p>
+
+<p>AI removed most of that road. A developer can now take what they built and run it in production themselves, on infrastructure they configured and understand, without asking anyone to make it runnable for them.</p>
+
+<h2>The real risk is different</h2>
+
+<p>None of this means production is easy or that discipline doesn't matter. Security, cost control, backups and monitoring still need real thought, and an AI that helps you configure them can also help you configure them badly if you don't ask the right questions.</p>
+
+<p>But that is a reason to own the whole thing, not to hand it off. The healthiest version of the future is not "AI builds it, someone else suffers." It is the developer who builds it, ships it and keeps it running, with AI covering the parts that used to belong to five other teams.</p>
+
+<p class="answer"><strong>AI didn't just let developers build a prototype over the weekend. It let them take it live, and keep it live, on their own.</strong></p>
